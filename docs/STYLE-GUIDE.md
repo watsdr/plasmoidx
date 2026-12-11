@@ -33,7 +33,7 @@ Every page opens with two beats:
 | retrofit (the hardware added to an engine) | kit (only when talking about a purchased kit) |
 | plasmoid (lowercase) | Plasmoid (mid-sentence) |
 | EVO — Exotic Vacuum Occurrence (Strike's term for a plasmoid) | energetic vacuum object |
-| the Embry-Riddle test (first mention: "an Embry-Riddle Aeronautical University master's (M.S.) thesis (2026)") | Embry-Riddle meter, Embry-Riddle-style numbers |
+| the Embry-Riddle test (first mention: "an Embry-Riddle Aeronautical University master's thesis (Master of Systems Engineering, 2026)") | Embry-Riddle meter, Embry-Riddle-style numbers |
 | the Embry-Riddle test / thesis test / measurement (never "independent meter": the manufacturer supplied the road-test hardware, so say so where relevant) | independent meter, university meter reading, meter block |
 | ionizer → bubbler → resonator (the three parts, in that order) | three beats (except Device/Study lab names) |
 | bubbler (plasmoid generator) on first mention | plasmoid generator / bubbler |
@@ -57,7 +57,7 @@ Every page opens with two beats:
 ## Acronyms
 
 Spell out on first use on each page, then use the short form: "carbon monoxide (CO)",
-"ultraviolet (UV)", "Exotic Vacuum Occurrence (EVO)", "master's (M.S.) thesis".
+"ultraviolet (UV)", "Exotic Vacuum Occurrence (EVO)". On first mention of Walker Hall’s Embry-Riddle thesis, write "master's thesis (Master of Systems Engineering)". Do not abbreviate that degree as M.S.
 Exceptions that need no expansion: FAQ, PDF, US, DIY.
 
 ## Numbers

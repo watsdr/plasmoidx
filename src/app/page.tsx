@@ -11,6 +11,8 @@ import { pageMeta, SITE_URL } from "@/lib/seo";
 import JsonLd from "@/components/JsonLd";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import MeasuredVsClaimed from "@/components/interactive/MeasuredVsClaimed";
+import NextRead from "@/components/NextRead";
+import { getExplainer } from "@/lib/explainers";
 
 const homeDescription =
   "Malcolm Bendall’s Thunderstorm Generator in plain English: what an Embry-Riddle master’s thesis measured (about 9.67% lower fuel use on a small generator, carbon monoxide down about 34% at idle) versus the bigger inventor claims.";
@@ -207,7 +209,7 @@ export default function WhyPage() {
               <li key={q.href}>
                 <Link
                   href={q.href}
-                  className="flex min-h-11 items-center justify-between gap-3 rounded-xl border border-ink-600/45 px-4 py-3 text-base tracking-tight text-mist-100 transition-colors hover:border-aurora/50 hover:text-mist-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aurora"
+                  className="flex min-h-11 items-center justify-between gap-3 rounded-xl border border-strong px-4 py-3 text-base tracking-tight text-mist-100 transition-colors hover:border-aurora/50 hover:text-mist-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-aurora"
                 >
                   <span>{q.label}</span>
                   <span aria-hidden className="text-mist-400">→</span>
@@ -340,12 +342,12 @@ export default function WhyPage() {
           </ScrollyChapter>
 
           <div className="mt-8 grid gap-8 sm:grid-cols-2 sm:gap-12">
-            <ScrollyChapter delay={80}>
+            <ScrollyChapter delay={80} className="measured-rule">
               <h3 className="text-base font-medium tracking-tight text-mist-50">
                 Embry-Riddle Aeronautical University
               </h3>
               <p className="mt-1 text-xs text-mist-400">
-                Master’s (M.S.) thesis · 2026 · manufacturer supplied road-test hardware
+                Master’s thesis (Master of Systems Engineering) · 2026 · manufacturer supplied road-test hardware
               </p>
               <p className="mt-4 text-sm leading-relaxed text-mist-200">
                 About{" "}
@@ -358,7 +360,7 @@ export default function WhyPage() {
                 change significantly). Measured — lead with this.
               </p>
             </ScrollyChapter>
-            <ScrollyChapter delay={140}>
+            <ScrollyChapter delay={140} className="claim-rule">
               <h3 className="text-base font-medium tracking-tight text-mist-50">
                 Inventor claims
               </h3>
@@ -378,6 +380,11 @@ export default function WhyPage() {
           <div className="mt-10 max-w-3xl">
             <MeasuredVsClaimed />
           </div>
+          <NextRead
+            href="/explainers/embry-riddle-thunderstorm-generator-test/"
+            title={getExplainer("embry-riddle-thunderstorm-generator-test").title}
+            note="The full writeup of the test this page leads with, and what it does not prove."
+          />
         </div>
       </section>
 
@@ -404,7 +411,7 @@ export default function WhyPage() {
               <ScrollyChapter key={card.href} as="li" delay={60 + i * 50}>
                 <Link
                   href={card.href}
-                  className="card-lift block h-full rounded-xl border border-ink-600/45 px-5 py-5 sm:px-6"
+                  className="card-lift block h-full rounded-xl border border-strong px-5 py-5 sm:px-6"
                 >
                   <span className="text-base font-medium tracking-tight text-mist-50">
                     {card.title}

@@ -29,7 +29,7 @@ export type Explainer = {
 };
 
 const meterLine =
-  "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s (M.S.) thesis (2026), with the road-test hardware supplied by the manufacturer, Plasmoid Power — found, under the conditions tested, a 9.67% lower fuel-use rate on a small generator and about 8.7% better fuel economy on a one-vehicle road test. In an idle test, carbon monoxide (CO) fell by about 34%, while carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly.";
+  "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026), with the road-test hardware supplied by the manufacturer, Plasmoid Power — found, under the conditions tested, a 9.67% lower fuel-use rate on a small generator and about 8.7% better fuel economy on a one-vehicle road test. In an idle test, carbon monoxide (CO) fell by about 34%, while carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly.";
 
 export const explainers: Explainer[] = [
   {
@@ -202,7 +202,7 @@ export const explainers: Explainer[] = [
     description:
       "The Embry-Riddle thesis on the Thunderstorm Generator in plain English: a 9.67% lower fuel-use rate on a small generator, about 34% less carbon monoxide at idle, and what that does not prove.",
     published: "2026-10-10",
-    lede: "An Embry-Riddle Aeronautical University master’s (M.S.) thesis tested Thunderstorm Generator retrofit hardware. The manufacturer, Plasmoid Power, supplied the hardware for the road test. Here is what it found, in plain numbers, and where its reach stops.",
+    lede: "An Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering) tested Thunderstorm Generator retrofit hardware. The manufacturer, Plasmoid Power, supplied the hardware for the road test. Here is what it found, in plain numbers, and where its reach stops.",
     blocks: [
       {
         heading: "The headline numbers",
@@ -260,7 +260,7 @@ export const explainers: Explainer[] = [
         kind: "claim",
         body: [
           "Claim: large fuel-efficiency gains, often framed as 90% or more.",
-          "Measured: a 9.67% lower fuel-use rate on a small generator and about 8.7% better economy on a one-vehicle road test, in the Embry-Riddle Aeronautical University master’s (M.S.) thesis (2026), under the conditions tested.",
+          "Measured: a 9.67% lower fuel-use rate on a small generator and about 8.7% better economy on a one-vehicle road test, in the Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026), under the conditions tested.",
         ],
       },
       {
@@ -431,7 +431,7 @@ export const explainers: Explainer[] = [
         heading: "What it is",
         kind: "plain",
         body: [
-          "A copper-toned chamber with nested spheres — outer, inner, and a tiny central core. CTR means contra-rotating: turning in opposite directions.",
+          "A copper-toned chamber with nested spheres — an outer sphere, a middle sphere, and a central core, sized 4∶3∶2. CTR means contra-rotating: turning in opposite directions.",
           "Hot exhaust enters one end of the resonator. The cool plasmoid stream leaves the inner sphere by pipe to the engine’s intake, just after the carburetor. The two streams spin opposite ways, and a calm “zero-plane” sits between them.",
         ],
       },
@@ -576,7 +576,7 @@ export const explainers: Explainer[] = [
         heading: "What has been measured",
         kind: "measured",
         body: [
-          "No measurement tests the person. Measurements test devices. The main university test is an Embry-Riddle Aeronautical University master’s (M.S.) thesis from 2026 that built and tested a Thunderstorm Generator retrofit.",
+          "No measurement tests the person. Measurements test devices. The main university test is an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering) from 2026 that built and tested a Thunderstorm Generator retrofit.",
           "It found a lower fuel-use rate in a small-generator test and a smaller carbon monoxide (CO) reading in an idle test. Its author wrote that the work “did not conclusively validate” the inventor’s own numbers. It did not test the plasmoid theory itself.",
         ],
       },
@@ -645,7 +645,7 @@ export const explainers: Explainer[] = [
         heading: "What was measured",
         kind: "measured",
         body: [
-          "A 2026 master’s (M.S.) thesis at Embry-Riddle Aeronautical University built and tested a Thunderstorm Generator retrofit. On a small generator under load, fuel use fell from 35.27 to 31.86 milliliters per minute, a 9.67% lower fuel-use rate. In an idle test, carbon monoxide (CO) fell by an average of 34%; carbon dioxide (CO₂) and oxygen showed no significant change.",
+          "A 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University built and tested a Thunderstorm Generator retrofit. On a small generator under load, fuel use fell from 35.27 to 31.86 milliliters per minute, a 9.67% lower fuel-use rate. In an idle test, carbon monoxide (CO) fell by an average of 34%; carbon dioxide (CO₂) and oxygen showed no significant change.",
           "On a one-vehicle road test, fuel economy was about 8.7% better, but only 4 of 8 cylinders were covered, retrofit runs had high winds, and the manufacturer, Plasmoid Power, supplied the road-test hardware.",
           "The thesis says it “did not conclusively validate” the inventor’s fuel and emissions claims and that its results fit “a modest positive effect.”",
         ],
@@ -801,7 +801,7 @@ export const explainers: Explainer[] = [
         heading: "What measurement shows",
         kind: "measured",
         body: [
-          "A 2026 master’s (M.S.) thesis at Embry-Riddle Aeronautical University measured a 9.67% lower fuel-use rate on a small generator under load and about 34% less carbon monoxide (CO) at idle. Carbon dioxide (CO₂) and oxygen showed no significant change.",
+          "A 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University measured a 9.67% lower fuel-use rate on a small generator under load and about 34% less carbon monoxide (CO) at idle. Carbon dioxide (CO₂) and oxygen showed no significant change.",
           "The thesis says it “did not conclusively validate” the inventor’s fuel and emissions claims and that its results fit “a modest positive effect.”",
         ],
       },
@@ -892,7 +892,7 @@ export const explainers: Explainer[] = [
         heading: "What has been measured since",
         kind: "measured",
         body: [
-          "A 2026 master’s (M.S.) thesis at Embry-Riddle Aeronautical University tested Thunderstorm Generator retrofit hardware. It measured a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle, with no significant change in carbon dioxide (CO₂) or oxygen. A one-vehicle road test showed about 8.7% better economy, using hardware the manufacturer, Plasmoid Power, supplied.",
+          "A 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University tested Thunderstorm Generator retrofit hardware. It measured a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle, with no significant change in carbon dioxide (CO₂) or oxygen. A one-vehicle road test showed about 8.7% better economy, using hardware the manufacturer, Plasmoid Power, supplied.",
           "The seller, Thunderstorm.tech, reports much larger results. Our page on those test results explains what they show and what is missing.",
         ],
       },
@@ -987,7 +987,7 @@ export const explainers: Explainer[] = [
         heading: "How the university thesis compares",
         kind: "measured",
         body: [
-          "A 2026 master’s (M.S.) thesis at Embry-Riddle Aeronautical University measured carbon monoxide (CO) about 34% lower at idle, with no significant change in carbon dioxide (CO₂) or oxygen, and a 9.67% lower fuel-use rate on a small generator.",
+          "A 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University measured carbon monoxide (CO) about 34% lower at idle, with no significant change in carbon dioxide (CO₂) or oxygen, and a 9.67% lower fuel-use rate on a small generator.",
           "So the thesis agrees that CO fell, but by far less, and it did not see the large CO₂ and oxygen changes the seller reports. Different engines, loads, analyzers and methods may explain part of the gap.",
         ],
       },
@@ -1038,7 +1038,7 @@ export const explainers: Explainer[] = [
         heading: "The measured anchor: the Embry-Riddle thesis",
         kind: "measured",
         body: [
-          "A 2026 master’s (M.S.) thesis at Embry-Riddle Aeronautical University built a Thunderstorm Generator retrofit and tested it. Fuel was weighed and timed. Exhaust was read with a five-gas analyzer.",
+          "A 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University built a Thunderstorm Generator retrofit and tested it. Fuel was weighed and timed. Exhaust was read with a five-gas analyzer.",
           "On a small generator under load, with the water-vapor (cold-gas) system on, fuel use fell from 35.27 to 31.86 milliliters per minute, a 9.67% drop. On a 1989 Chevrolet Blazer road loop, fuel economy was about 8.7% better, but the retrofit covered only four of eight cylinders and the retrofit runs had high winds.",
           "In an idle test of the small generator, carbon monoxide (CO) fell by an average of 34%. Carbon dioxide (CO₂) and oxygen showed no significant change, which the thesis says contradicts the inventor’s claims. Hydrocarbons showed no significant correlation.",
           "The thesis says it “did not conclusively validate” the inventor’s fuel and emissions claims, that its results fit “a modest positive effect,” and that the system “should not be entirely dismissed.”",
@@ -1107,7 +1107,7 @@ export const explainers: Explainer[] = [
         heading: "Measured: the university thesis",
         kind: "measured",
         body: [
-          "These three tests are from one master’s (M.S.) thesis at Embry-Riddle Aeronautical University (2026). For the road test, the main vortex unit, piping and bubbler were supplied by Plasmoid Power, the seller.",
+          "These three tests are from one master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University (2026). For the road test, the main vortex unit, piping and bubbler were supplied by Plasmoid Power, the seller.",
         ],
         table: {
           caption: "Embry-Riddle thesis tests",
@@ -1115,7 +1115,7 @@ export const explainers: Explainer[] = [
           rows: [
             [
               "Idle exhaust test, small generator, 10 runs each way",
-              "Walker Hall, M.S. student, with faculty advisers named in the thesis",
+              "Walker Hall, Master of Systems Engineering student, with faculty advisers named in the thesis",
               "Not stated in the thesis text we read",
               "Exhaust gases from a Troy-Bilt 5550 generator at idle inside a trailer, read with a five-gas analyzer",
               "Carbon monoxide (CO) down by an average of 34%. Carbon dioxide (CO₂) and oxygen: no significant change.",
@@ -1403,7 +1403,7 @@ export const explainers: Explainer[] = [
         heading: "An example that answers most of the questions",
         kind: "measured",
         body: [
-          "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s (M.S.) thesis (2026) — weighed and timed gasoline on each run of a small generator at about 2,760 watts (W) of load. Fuel use fell from 35.27 to 31.86 mL/min, a 9.67% lower fuel-use rate.",
+          "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) — weighed and timed gasoline on each run of a small generator at about 2,760 watts (W) of load. Fuel use fell from 35.27 to 31.86 mL/min, a 9.67% lower fuel-use rate.",
           "Its one-vehicle road test (a 1989 Chevrolet Blazer, 10 runs each way on a loop of about 20 miles) found about 8.7% better fuel economy. The thesis notes limits: only four of eight cylinders were covered, retrofit runs had high winds, and the manufacturer, Plasmoid Power, supplied the road-test hardware.",
         ],
       },
@@ -1547,7 +1547,7 @@ export const explainers: Explainer[] = [
         heading: "What the test measured",
         kind: "measured",
         body: [
-          "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s (M.S.) thesis (2026) — found about 34% less carbon monoxide (CO) in an idle test. Carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly.",
+          "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) — found about 34% less carbon monoxide (CO) in an idle test. Carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly.",
           "The −34% is carbon monoxide only. It is not a drop in all emissions.",
         ],
       },

@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { explainers } from "@/lib/explainers";
+import { explainers, getExplainer } from "@/lib/explainers";
 import { pageMeta } from "@/lib/seo";
+import NextRead from "@/components/NextRead";
 
 export const metadata: Metadata = pageMeta({
   path: "/explainers/",
@@ -30,8 +31,8 @@ export default function ExplainersIndex() {
       <ul className="mt-12 max-w-2xl divide-y divide-ink-600/40 border-t border-ink-600/40">
         {explainers.map((e) => (
           <li key={e.slug} className="py-6">
-            <h2 className="text-lg font-medium tracking-tight">
-              <Link href={`/explainers/${e.slug}/`} className="link-aurora">
+            <h2 className="text-lg font-medium leading-snug tracking-tight">
+              <Link href={`/explainers/${e.slug}/`} className="link-aurora inline-block py-1">
                 {e.title}
               </Link>
             </h2>
@@ -39,6 +40,18 @@ export default function ExplainersIndex() {
           </li>
         ))}
       </ul>
+      <NextRead
+        href="/explainers/what-is-a-plasmoid/"
+        title={getExplainer("what-is-a-plasmoid").title}
+        note="Start with the short definition, then come back for the rest of the list."
+      />
+      <p className="mt-8 text-sm leading-relaxed text-mist-300">
+        For the full course, open{" "}
+        <Link href="/study/" className="link-aurora">
+          Study
+        </Link>
+        .
+      </p>
     </div>
   );
 }

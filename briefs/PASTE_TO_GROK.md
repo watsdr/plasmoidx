@@ -16,7 +16,7 @@ Repo: https://github.com/watsdr/plasmoidx (branch `main`)
 - After every ship/session end: update `HANDOFF.md` before handing back (Derek-required hygiene).
 
 ## Current task
-No active build task. Read HANDOFF.md and confirm you're synced. Don't ship anything until Derek gives you a Current task.
+A draft reading-flow and wording pass is on branch `cursor/reading-flow-wording-6780`. It is not merged and not deployed. Wait for Derek to approve the wording quotes in the draft PR before any merge or deploy. Do not invent measured results.
 
 ## When finished
 - **Required:** update `HANDOFF.md` (session log + what’s live + suggested next) before stopping or handing back.

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import NextRead from "@/components/NextRead";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import { explainers, type Explainer } from "@/lib/explainers";
 import { absUrl } from "@/lib/seo";
@@ -24,6 +25,8 @@ const kindLabel = {
 export default function ExplainerArticle({ e }: { e: Explainer }) {
   const url = absUrl(`/explainers/${e.slug}/`);
   // Related explainers: 3 others not already in "Keep learning", in list order after this one.
+  const next = e.related.find((r) => r.href.startsWith("/explainers/"));
+  const keep = next ? e.related.filter((r) => r !== next) : e.related;
   const linked = new Set(e.related.map((r) => r.href));
   const i = explainers.findIndex((x) => x.slug === e.slug);
   const related = [...explainers.slice(i + 1), ...explainers.slice(0, i)]
@@ -175,22 +178,29 @@ export default function ExplainerArticle({ e }: { e: Explainer }) {
         </section>
       )}
 
-      <nav aria-label="Keep learning" className="mt-14 max-w-2xl border-t border-ink-600/40 pt-8">
-        <h2 className="text-sm font-medium text-mist-50">Keep learning</h2>
-        <ul className="mt-3 space-y-2 text-sm">
-          {e.related.map((r) => (
-            <li key={r.href}>
-              <Link href={r.href} className="link-aurora">
-                {r.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <h2 className="mt-8 text-sm font-medium text-mist-50">Related explainers</h2>
-        <ul className="mt-3 space-y-2 text-sm">
+      {next ? (
+        <NextRead href={next.href} title={next.label} />
+      ) : null}
+      <nav aria-label="Keep learning" className="mt-10 max-w-2xl border-t border-ink-600/40 pt-8">
+        {keep.length > 0 ? (
+          <>
+            <h2 className="text-sm font-medium text-mist-50">Keep learning</h2>
+            <ul className="mt-3 space-y-1 text-sm">
+              {keep.map((r) => (
+                <li key={r.href}>
+                  <Link href={r.href} className="link-aurora inline-flex min-h-11 items-center">
+                    {r.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : null}
+        <h2 className={`${keep.length > 0 ? "mt-8" : ""} text-sm font-medium text-mist-50`}>Related explainers</h2>
+        <ul className="mt-3 space-y-1 text-sm">
           {related.map((x) => (
             <li key={x.slug}>
-              <Link href={`/explainers/${x.slug}/`} className="link-aurora">
+              <Link href={`/explainers/${x.slug}/`} className="link-aurora inline-flex min-h-11 items-center">
                 {x.title}
               </Link>
             </li>
