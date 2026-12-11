@@ -138,7 +138,7 @@ Note: Perf swings with Namecheap TTFB/TLS (~200 ms handshake). Prefer two runs i
 
 ## Suggested next (Derek picks)
 
-1. **Review the reading-flow draft** on branch `cursor/reading-flow-wording-6780` — wording quotes are in the draft PR. Do not merge and do not deploy until Derek approves the wording.
+1. **Review draft PR #16** (https://github.com/watsdr/plasmoidx/pull/16) on `cursor/reading-flow-wording-6780` — wording quotes are in the PR body. Do not merge and do not deploy until Derek approves the wording.
 2. **Review draft PR #14** (https://github.com/watsdr/plasmoidx/pull/14) — contrast-token tests only. Still draft; not merged, not deployed.
 3. **Facebook Scrape Again** for explainer URLs (Derek) — per-page OG cards at `/og/explainers/<slug>.png`.
 4. **Optional Cloudflare CDN** in front for TLS/TTFB (Derek’s decision).
@@ -148,7 +148,7 @@ Note: Perf swings with Namecheap TTFB/TLS (~200 ms handshake). Prefer two runs i
 
 ## Session log (append, newest first)
 
-- **2026-12-11** — Reading-flow and wording draft (branch `cursor/reading-flow-wording-6780`; not merged, not deployed). PRs #12 and #13 are already merged on `main`; this pass does not deploy them. Degree name spelled out as master’s thesis (Master of Systems Engineering). Resonator copy now says outer sphere, middle sphere, and central core, sized 4∶3∶2 (the “tiny central core” line is gone). Flashcard and glossary RFEU path is `259.2 × 500` with the minus kept on the melting point (−259.2 °C). Plasmoid-gun caption notes it is separate from the thesis’s “Vajra” (the retrofit vortex unit). Reading path: Next read on Home, Study, Device, Explainers, and Sources; claims compare leads with measured, solid aurora vs dashed gold. No measured numbers changed. Contrast tokens unchanged (`--border-strong`, `--claimed-label`).
+- **2026-12-11** — Reading-flow and wording draft (https://github.com/watsdr/plasmoidx/pull/16, branch `cursor/reading-flow-wording-6780`; not merged, not deployed). PRs #12 and #13 are already merged on `main`; this pass does not deploy them. Degree name spelled out as master’s thesis (Master of Systems Engineering). Resonator copy now says outer sphere, middle sphere, and central core, sized 4∶3∶2 (the “tiny central core” line is gone). Flashcard and glossary RFEU path is `259.2 × 500` with the minus kept on the melting point (−259.2 °C). Plasmoid-gun caption notes it is separate from the thesis’s “Vajra” (the retrofit vortex unit). Reading path: Next read on Home, Study, Device, Explainers, and Sources; claims compare leads with measured, solid aurora vs dashed gold. No measured numbers changed. Contrast tokens unchanged (`--border-strong`, `--claimed-label`).
 
 - **2026-11-11** — Image accuracy v3 (DRAFT, branch `cursor/image-accuracy-v3`, stacked on draft PR #12; not merged, not deployed). Checked 28 figures/figure groups against the Hall 2026 thesis (full text), WO2025158126A1 and Thunderstorm.tech test results. Fixed 8: resonator spheres redrawn to 4∶3∶2 with exhaust anticlockwise in the outer cavity, cool stream clockwise in the inner cavity, intake outlet at the exhaust end (NestedSpheres, SiteVisuals, DeviceSystemFlow, DeviceBeats glyphs + lab text); claim chips on SiteVisuals now dashed gold; chart legend "Hatched" → "Dashed-outline"; no stub bar at 0%; old AI rasters dropped from sw.js precache (v17). 4 unverified (Alpha–Omega MeV values, Vajra cone geometry, RFEU sign, MOE 16×8). No measured numbers changed. Report: /workspace/plasmoidx-image-audit/findings.md (not in git).
 
