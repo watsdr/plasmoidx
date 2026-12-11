@@ -15,7 +15,7 @@ Platform notes (apply to all five):
 **Link:** https://plasmoidx.com/explainers/embry-riddle-thunderstorm-generator-test/
 
 ```
-Measured: an Embry-Riddle master's (M.S.) thesis tested Malcolm Bendall's Thunderstorm Generator and found about 9–10% lower fuel use on a small generator and about 34% less carbon monoxide in an idle test (carbon dioxide, oxygen and hydrocarbons did not change significantly). Real, and smaller than the inventor's 90% claim. Plain-English breakdown:
+Measured: an Embry-Riddle master's thesis (Master of Systems Engineering) tested Malcolm Bendall's Thunderstorm Generator and found about 9–10% lower fuel use on a small generator and about 34% less carbon monoxide in an idle test (carbon dioxide, oxygen and hydrocarbons did not change significantly). Real, and smaller than the inventor's 90% claim. Plain-English breakdown:
 https://plasmoidx.com/explainers/embry-riddle-thunderstorm-generator-test/
 ```
 

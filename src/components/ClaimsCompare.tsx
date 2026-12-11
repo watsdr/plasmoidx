@@ -10,8 +10,8 @@ export default function ClaimsCompare({ className = "" }: Props) {
   return (
     <div className={className}>
       <p className="max-w-2xl text-sm leading-relaxed text-mist-300">
-        Three columns per claim. Education tone: measured first, inventor
-        labeled, limits stated.
+        Three columns per claim: what was measured, then the inventor claim,
+        then what it does not prove.
       </p>
       <div className="mt-6 space-y-6">
         {claimRows.map((row) => (
@@ -21,20 +21,20 @@ export default function ClaimsCompare({ className = "" }: Props) {
             className="rounded-xl border border-ink-600/45 px-4 py-4 sm:px-5"
           >
             <div className="grid gap-5 sm:grid-cols-3 sm:gap-6">
-              <div>
-                <h3 className="evidence-label evidence-label--claimed">
-                  Inventor claim
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-mist-200">
-                  {row.inventor}
-                </p>
-              </div>
-              <div>
+              <div className="measured-rule">
                 <h3 className="evidence-label evidence-label--measured">
                   What the meter showed
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-mist-200">
                   {row.meter}
+                </p>
+              </div>
+              <div className="claim-rule">
+                <h3 className="evidence-label evidence-label--claimed">
+                  Inventor claim
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-mist-200">
+                  {row.inventor}
                 </p>
               </div>
               <div>

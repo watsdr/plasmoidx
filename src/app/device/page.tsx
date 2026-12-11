@@ -21,6 +21,7 @@ import {
 } from "@/lib/explain";
 import { deviceBeats, ratios } from "@/lib/content";
 import { getExplainer } from "@/lib/explainers";
+import NextRead from "@/components/NextRead";
 
 /** Whole-unit explainer that already pairs with this walkthrough. */
 const nextRead = getExplainer("thunderstorm-generator");
@@ -246,7 +247,7 @@ export default function DevicePage() {
               a simplified model from inventor notes, not a product shot. The soft
               pulse and step-through below highlights opposing tiers.
             </p>
-            <div className="mt-5"><VajraVisual caption="Plasmoid gun (vajra quadrature): a simplified teaching model from inventor notes, not a product photo." /></div>
+            <div className="mt-5"><VajraVisual caption="Plasmoid gun (vajra quadrature): a simplified teaching model from inventor notes, not a product photo. This figure is separate from the thesis’s use of “Vajra,” which names the retrofit vortex unit." /></div>
             <VajraLab />
           </ScrollyChapter>
         </div>
@@ -383,16 +384,11 @@ export default function DevicePage() {
         </ul>
       </nav>
 
-      <nav aria-label="Next read" className="mt-10 max-w-2xl">
-        <h2 className="text-sm font-medium text-mist-50">Next read</h2>
-        <ul className="mt-2 text-sm">
-          <li>
-            <Link href={`/explainers/${nextRead.slug}/`} className="link-aurora">
-              {nextRead.title}
-            </Link>
-          </li>
-        </ul>
-      </nav>
+      <NextRead
+        href={`/explainers/${nextRead.slug}/`}
+        title={nextRead.title}
+        note="Plain-English overview of the same three-part unit."
+      />
 
       <NewsletterSignup className="mt-12 max-w-2xl" />
     </div>

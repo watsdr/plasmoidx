@@ -78,7 +78,7 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     abbr: "RFEU",
     title: "Resonant Frequency Energy Unit",
-    body: "A building-block energy unit (129,600) tied to protium — the common form of hydrogen. One path in the locks: −259.2 × 500. Related: 518,400 ÷ 129,600 = 4 in the model.",
+    body: "A building-block energy unit (129,600) tied to protium — the common form of hydrogen. One path in the locks: 259.2 × 500 (protium melts at −259.2 °C). Related: 518,400 ÷ 129,600 = 4 in the model.",
     href: "/study/#locks",
   },
   {
@@ -138,7 +138,7 @@ export const glossaryTerms: GlossaryTerm[] = [
   {
     abbr: "ERA",
     title: "Embry-Riddle test",
-    body: "Embry-Riddle Aeronautical University master’s (M.S.) thesis (2026) — the test this site leads with (the manufacturer supplied the road-test hardware): a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide in an idle test. Not a Plasmoid X credential.",
+    body: "Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) — the test this site leads with (the manufacturer supplied the road-test hardware): a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide in an idle test. Not a Plasmoid X credential.",
     href: "/study/#honest-numbers",
   },
 ];

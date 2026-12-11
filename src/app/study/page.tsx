@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
+import NextRead from "@/components/NextRead";
+import { getExplainer } from "@/lib/explainers";
 import JsonLd from "@/components/JsonLd";
 import StudyChips from "@/components/StudyChips";
 import GuidedPath from "@/components/GuidedPath";
@@ -84,20 +86,26 @@ export default function StudyPage() {
           <span className="font-medium text-aurora">51.84°</span> is the mouth
           of the mould. Clockwise stores; anticlockwise spends.
         </p>
-        <p className="mt-4 text-sm text-mist-300">
-          New here? Read a quick explainer first:{" "}
-          <Link href="/explainers/what-is-a-plasmoid/" className="link-aurora">
-            What is a plasmoid?
-          </Link>{" "}
-          ·{" "}
-          <Link href="/explainers/thunderstorm-generator/" className="link-aurora">
-            Thunderstorm Generator explained
-          </Link>{" "}
-          ·{" "}
-          <Link href="/explainers/embry-riddle-thunderstorm-generator-test/" className="link-aurora">
-            What the Embry-Riddle test measured
-          </Link>
-        </p>
+        <nav aria-label="Start here" className="mt-5">
+          <p className="text-sm text-mist-300">New here? Read a quick explainer first.</p>
+          <ul className="mt-2 space-y-1 text-sm">
+            <li>
+              <Link href="/explainers/what-is-a-plasmoid/" className="link-aurora inline-flex min-h-11 items-center">
+                What is a plasmoid?
+              </Link>
+            </li>
+            <li>
+              <Link href="/explainers/thunderstorm-generator/" className="link-aurora inline-flex min-h-11 items-center">
+                Thunderstorm Generator explained
+              </Link>
+            </li>
+            <li>
+              <Link href="/explainers/embry-riddle-thunderstorm-generator-test/" className="link-aurora inline-flex min-h-11 items-center">
+                What the Embry-Riddle test measured
+              </Link>
+            </li>
+          </ul>
+        </nav>
       </header>
 
       {/* Teach → act scrollytelling — calm chapters; dense labs stay below */}
@@ -235,18 +243,19 @@ export default function StudyPage() {
           <h2 className="fluid-title font-semibold text-mist-50">
             Honest numbers
           </h2>
-          <p className="mt-2 max-w-xl text-sm text-mist-300">
-            Bookmarkable compare: inventor claim → what the meter showed → what
-            it does not prove. Embry-Riddle leads; 90% figures stay labeled.
+          <p className="mt-2 max-w-xl text-sm leading-relaxed text-mist-300">
+            Bookmarkable compare: what the meter showed, then the inventor
+            claim, then what it does not prove. Embry-Riddle leads; 90% figures
+            stay labeled.
           </p>
         </ScrollyChapter>
         <div className="mt-6 grid gap-8 sm:grid-cols-2 sm:gap-12">
-          <div>
+          <div className="measured-rule">
             <h3 className="font-medium tracking-tight text-mist-50">
               Embry-Riddle Aeronautical University
             </h3>
             <p className="mt-1 text-xs text-mist-400">
-              Master’s (M.S.) thesis · 2026 · manufacturer supplied road-test hardware
+              Master’s thesis (Master of Systems Engineering) · 2026 · manufacturer supplied road-test hardware
             </p>
             <ul className="mt-3 space-y-2 text-sm text-mist-200">
               <li>
@@ -263,7 +272,7 @@ export default function StudyPage() {
               Real, below big marketing claims. Lead with this.
             </p>
           </div>
-          <div>
+          <div className="claim-rule">
             <h3 className="font-medium tracking-tight text-mist-50">
               Inventor claims
             </h3>
@@ -280,6 +289,11 @@ export default function StudyPage() {
             Claims compare
           </h3>
           <ClaimsCompare className="mt-4" />
+          <NextRead
+            href="/explainers/embry-riddle-thunderstorm-generator-test/"
+            title={getExplainer("embry-riddle-thunderstorm-generator-test").title}
+            note="The same measured numbers, with the test setup and what it does not prove."
+          />
         </div>
       </section>
 
@@ -540,8 +554,7 @@ export default function StudyPage() {
           Check yourself
         </h2>
         <p className="mt-2 max-w-xl text-sm text-mist-300">
-          Six plain questions on the locks, charge, plasmoids (EVOs)
-          (EVOs), the university meter, and the device beats.
+          Six plain questions on the locks, charge, plasmoids (EVOs), the Embry-Riddle test, and the device beats.
         </p>
         <StudyQuiz />
       </section>

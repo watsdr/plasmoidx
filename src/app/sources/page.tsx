@@ -4,6 +4,8 @@ import Link from "next/link";
 import { externalLinks, msaartExpansion } from "@/lib/content";
 import { errataItems } from "@/lib/faq";
 import ScrollyChapter from "@/components/ScrollyChapter";
+import NextRead from "@/components/NextRead";
+import { getExplainer } from "@/lib/explainers";
 
 export const metadata: Metadata = {
   ...pageMeta({
@@ -110,19 +112,19 @@ export default function SourcesPage() {
           </h2>
         </ScrollyChapter>
         <ol className="mt-6 space-y-6">
-          <ScrollyChapter as="li" delay={60}>
+          <ScrollyChapter as="li" delay={60} className="measured-rule">
             <h3 className="text-base font-medium tracking-tight text-mist-50">
               Measured
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-mist-300">
-              Embry-Riddle Aeronautical University master’s (M.S.) thesis (2026) —
+              Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) —
               test this site leads with (the manufacturer supplied the road-test hardware): a 9.67% lower
               fuel-use rate on a small generator, and about 34% less carbon
               monoxide (CO) in an idle test, with carbon dioxide, oxygen and
               hydrocarbons not significantly changed. Not a Plasmoid X credential; cited as used on the site.
             </p>
           </ScrollyChapter>
-          <ScrollyChapter as="li" delay={100}>
+          <ScrollyChapter as="li" delay={100} className="claim-rule">
             <h3 className="text-base font-medium tracking-tight text-mist-50">
               Inventor claims
             </h3>
@@ -293,7 +295,13 @@ export default function SourcesPage() {
         </ul>
       </section>
 
-      <div className="mt-16 flex flex-wrap items-center gap-3 border-t border-ink-600/40 pt-10">
+      <NextRead
+        href="/explainers/embry-riddle-thunderstorm-generator-test/"
+        title={getExplainer("embry-riddle-thunderstorm-generator-test").title}
+        note="How that university test was run, and what it does not prove."
+      />
+
+      <div className="mt-10 flex flex-wrap items-center gap-3">
         <Link href="/study/" className="btn-primary">
           Study
         </Link>
