@@ -102,6 +102,7 @@ const findCards = [
 
 const commonQuestions = [
   { href: "/explainers/does-the-thunderstorm-generator-work/", label: "Does the Thunderstorm Generator work?" },
+  { href: "/explainers/how-could-the-thunderstorm-generator-work/", label: "How could it actually work?" },
   { href: "/explainers/is-the-thunderstorm-generator-a-scam/", label: "Is it a scam?" },
   { href: "/explainers/embry-riddle-thunderstorm-generator-test/", label: "What did the Embry-Riddle test measure?" },
   { href: "/explainers/who-is-malcolm-bendall/", label: "Who is Malcolm Bendall?" },

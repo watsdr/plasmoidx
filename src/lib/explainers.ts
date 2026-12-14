@@ -2,8 +2,8 @@
 
 export type ExplainerBlock = {
   heading: string;
-  /** "measured" = a measurement; "claim" = inventor / seller / model; "commentary" = outside commentary; "plain" = definition or site note */
-  kind: "measured" | "claim" | "seller" | "commentary" | "plain";
+  /** "measured" = a university measurement; "lab" = a laboratory report the seller side commissioned; "ordinary" = textbook physics; "frontier" = untested, not disproven; "claim" = inventor / model; "seller" = seller statement; "commentary" = outside commentary; "plain" = definition or site note */
+  kind: "measured" | "lab" | "ordinary" | "frontier" | "claim" | "seller" | "commentary" | "plain";
   body: string[];
   /** Optional data table shown after the paragraphs */
   table?: { caption: string; head: string[]; rows: string[][] };
@@ -210,6 +210,7 @@ export const explainers: Explainer[] = [
         body: [
           meterLine,
           "This site leads with these numbers because they come from a university thesis test, not from the inventor or a seller. The manufacturer did supply the road-test hardware, so read the road-test result with that in mind.",
+          "With the device fitted but its air line off (the thesis calls this cold gas off), fuel use was about 3% higher than the control: 36.34 milliliters per minute against 35.27. With the air line on, fuel use was 31.86 milliliters per minute, 9.67% lower. The saving in that test showed up only when the air line was on.",
         ],
       },
       {
@@ -236,6 +237,7 @@ export const explainers: Explainer[] = [
       },
     ],
     related: [
+      { href: "/explainers/how-could-the-thunderstorm-generator-work/", label: "How could the Thunderstorm Generator actually work?" },
       { href: "/study/#honest-numbers", label: "Study: Honest numbers" },
       { href: "/explainers/does-the-thunderstorm-generator-work/", label: "Does the Thunderstorm Generator work?" },
       { href: "/sources/", label: "Sources & method" },
@@ -654,7 +656,7 @@ export const explainers: Explainer[] = [
         heading: "What the seller and inventor claim",
         kind: "seller",
         body: [
-          "Thunderstorm.tech reports far larger results from tests in the UK, Florida and the United Arab Emirates (UAE): for example, carbon monoxide down 97.1% in a UK test and carbon dioxide down 99.56% in a Florida test. Its kit page says the technology showed up to 98% CO and hydrocarbon reduction in UK testing. We have not seen the full reports or who paid for them, so these stay labeled as the seller’s numbers.",
+          "Thunderstorm.tech reports far larger results from tests in the UK, Florida and the United Arab Emirates (UAE): for example, carbon monoxide down 97.1% in a UK test and carbon dioxide down 99.56% in a Florida test. Its kit page says the technology showed up to 98% CO and hydrocarbon reduction in UK testing. We have now read the UK Element report: it is lab-measured, Land Logical Ltd of Dartford commissioned it, and the test was at zero load with air dilution. We have not seen the full Clearwater or United Arab Emirates reports, so those stay labeled as the seller’s numbers.",
           "The university thesis did not reproduce them: it found no significant change in CO₂ or oxygen. Our page on other tests lists who ran each one.",
           "Inventor claim: Malcolm Bendall describes the device as “a proprietary plasmoid-induced and controlled atomic energy release process which allows water to be used as an atomic fuel,” as quoted by Skeptoid. No test this site cites has shown water acting as a fuel.",
         ],
@@ -969,7 +971,7 @@ export const explainers: Explainer[] = [
         heading: "Who ran each test, and what is missing",
         kind: "plain",
         body: [
-          "Dartford, UK: the page says Element, a testing company, tested a fitted engine at the Land Logical facility, and shows an image it calls the original source document. The engine type and load are not given, and the page does not say who paid.",
+          "Dartford, UK: Element Materials Technology tested a Honda 5500CL generator at zero load. Land Logical Ltd of Dartford commissioned the test. Oxygen was 10.4% with the device and 0.15% without it, which shows air dilution. Carbon monoxide (CO) is still about 94% lower after that dilution is corrected. Nitrogen oxides (NOx) were not lower. The seller’s page shows an image it calls the original source document; the full report is on the Strike Foundation test-reports page.",
           "Clearwater, Florida: a generator at 60 hertz (Hz) under a 2,400 watt (W) load. The tester is not named. Several cells have no unit or no before value, so some of the percentages cannot be checked from the table.",
           "Star Cement, UAE: a Honda 5 kW gasoline engine at the company’s Al Nakla Mines Workshop, run in partnership with Strike Foundation (UK), per the page.",
           "Test 13: Plasmoid Power’s own test on a 5,500 W generator under a 2,200 W load, five runs over four hours. The page says it is self-certified, signed by the company’s chief executive. The first run was left out of the averages, and hydrocarbons went up. The page gives no numbers for this test.",
@@ -980,7 +982,7 @@ export const explainers: Explainer[] = [
         kind: "plain",
         body: [
           "The number comes from the Dartford table: oxygen went from 0.15% to 10.40% of the exhaust sample. That is a rise of about 10 percentage points. Because the starting value is so small, the same rise works out to a percent change of about 6,833%. The seller’s own Star Cement table lists ordinary outside air at 21.07% oxygen.",
-          "A gas analyzer reports concentration: how much of each gas is in the sample, not how much the engine made. A sample with more oxygen and less of everything else would also look this way if outside air mixed into it. The published summary does not say how that was ruled out, which a full report could show.",
+          "A gas analyzer reports concentration: how much of each gas is in the sample, not how much the engine made. A sample with more oxygen and less of everything else would also look this way if outside air mixed into it. The full Element report notes air dilution: oxygen was 10.4% with the device and 0.15% without it, at zero load. Carbon monoxide is still about 94% lower after that dilution is corrected. Nitrogen oxides were not lower.",
         ],
       },
       {
@@ -1001,7 +1003,7 @@ export const explainers: Explainer[] = [
       },
     ],
     faq: [
-      { q: "Are the Thunderstorm.tech test results independent?", a: "The seller calls them independent. We could not check who paid for any of them, the Clearwater tester is not named, and Test 13 is self-certified by Plasmoid Power." },
+      { q: "Are the Thunderstorm.tech test results independent?", a: "The seller calls them independent. The UK Element test was commissioned by Land Logical Ltd and run by Element Materials Technology at zero load. We still could not check who paid for Clearwater, and Test 13 is self-certified by Plasmoid Power." },
       { q: "What does “+6,833% oxygen” mean?", a: "In the Dartford table, oxygen in the exhaust sample went from 0.15% to 10.40%, about 10 percentage points. Because the starting value is tiny, the percent change is about 6,833%." },
       { q: "Did the university test confirm the seller’s results?", a: "No. The Embry-Riddle master’s thesis (2026) measured carbon monoxide (CO) about 34% lower at idle and no significant change in carbon dioxide (CO₂) or oxygen." },
     ],
@@ -1039,7 +1041,7 @@ export const explainers: Explainer[] = [
         kind: "measured",
         body: [
           "A 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University built a Thunderstorm Generator retrofit and tested it. Fuel was weighed and timed. Exhaust was read with a five-gas analyzer.",
-          "On a small generator under load, with the water-vapor (cold-gas) system on, fuel use fell from 35.27 to 31.86 milliliters per minute, a 9.67% drop. On a 1989 Chevrolet Blazer road loop, fuel economy was about 8.7% better, but the retrofit covered only four of eight cylinders and the retrofit runs had high winds.",
+          "On a small generator under load, with the water-vapor (cold-gas) system on, fuel use fell from 35.27 to 31.86 milliliters per minute, a 9.67% drop. With the device fitted but that air line off, fuel use was about 3% higher than the control: 36.34 milliliters per minute against 35.27. On a 1989 Chevrolet Blazer road loop, fuel economy was about 8.7% better, but the retrofit covered only four of eight cylinders and the retrofit runs had high winds.",
           "In an idle test of the small generator, carbon monoxide (CO) fell by an average of 34%. Carbon dioxide (CO₂) and oxygen showed no significant change, which the thesis says contradicts the inventor’s claims. Hydrocarbons showed no significant correlation.",
           "The thesis says it “did not conclusively validate” the inventor’s fuel and emissions claims, that its results fit “a modest positive effect,” and that the system “should not be entirely dismissed.”",
         ],
@@ -1099,9 +1101,9 @@ export const explainers: Explainer[] = [
     title: "Other Thunderstorm Generator tests: who ran each one",
     question: "What other tests of the Thunderstorm Generator exist, and who ran and paid for them?",
     description:
-      "The Thunderstorm Generator tests we could find, in two labeled tables: the university thesis (measured) and four tests reported by the inventor’s side, with who ran each, what was measured, and what we could not verify.",
+      "Thunderstorm Generator tests in plain English: the university thesis, a UK laboratory report, a 2026 development test in India described without its figures, and seller-reported tests whose full reports we have not read.",
     published: "2026-10-15",
-    lede: "Several tests of the Thunderstorm Generator have been published. This page lists each one with who ran it, who paid, what was measured, and what the result was. The university thesis is shown first. The seller-side tests come second and are labeled as reported by the inventor’s side.",
+    lede: "Several tests of the Thunderstorm Generator have been published. This page lists each one with who ran it, who paid, and what kind of result it is. The university thesis is shown first. A UK laboratory report we have read comes next, then a 2026 development test in India that we describe without copying its figures. Seller-side tests whose full reports we have not read come last.",
     blocks: [
       {
         heading: "Measured: the university thesis",
@@ -1124,8 +1126,8 @@ export const explainers: Explainer[] = [
               "Fuel test, small generator under load (about 2,760 W)",
               "Same",
               "Not stated in the thesis text we read",
-              "Gasoline weighed and timed on each run, baseline versus retrofit with the water-vapor (cold-gas) system on",
-              "Fuel-use rate 35.27 mL/min down to 31.86 mL/min, 9.67% lower",
+              "Gasoline weighed and timed on each run, baseline versus retrofit with the water-vapor (cold-gas) air line on, and with that air line off",
+              "Air line on: 35.27 mL/min down to 31.86 mL/min, 9.67% lower. Air line off: 36.34 mL/min, about 3% higher than the control.",
             ],
             [
               "Road test, 1989 Chevrolet Blazer, 10 runs each way",
@@ -1138,22 +1140,31 @@ export const explainers: Explainer[] = [
         },
       },
       {
-        heading: "Reported by the inventor’s side: four tests",
+        heading: "Dartford, UK: lab-measured, seller-commissioned",
+        kind: "lab",
+        body: [
+          "Element Materials Technology tested a Honda 5500CL generator at zero load. Land Logical Ltd of Dartford commissioned the test. The laboratory measured concentrations only, with no exhaust flow and no fuel flow.",
+          "Oxygen was 10.4% with the device and 0.15% without it, which shows air mixed into the sample. Carbon monoxide (CO) is still about 94% lower after that dilution is corrected. Nitrogen oxides (NOx) were not lower.",
+        ],
+      },
+      {
+        heading: "India, 2026: a development test, described without its figures",
+        kind: "plain",
+        body: [
+          "On 17 and 18 April 2026, ICAT, a testing laboratory in Manesar, India, ran a development test of a Thunderstorm Generator on a gasoline generator. Rockpecker Private Limited paid for the test.",
+          "In our own words: the report describes lower fuel use and lower carbon monoxide (CO) and hydrocarbons (HC), with higher nitrogen oxides (NOx). It is a development test, not a certification. We are not copying tables, quotations, or figures from that report. Read it on the Strike Foundation test-reports page.",
+        ],
+      },
+      {
+        heading: "Reported by the inventor’s side: three tests we have not read in full",
         kind: "claim",
         body: [
-          "These four tests are published on Thunderstorm.tech, the seller’s site. We have not seen the full original reports. We list them as reported by the inventor’s side, not as measurements we can vouch for. The site describes them as independent and certified. We could not check who paid for any of them.",
+          "These three tests are published on Thunderstorm.tech, the seller’s site. We have not seen the full original reports for them. The UK Element test is in the section above, because that report has now been read. We list these three as reported by the inventor’s side, not as measurements we can vouch for. The site describes them as independent and certified. We could not check who paid for them.",
         ],
         table: {
-          caption: "Tests reported on Thunderstorm.tech",
+          caption: "Tests reported on Thunderstorm.tech whose full reports we have not read",
           head: ["Test", "Who ran it", "Who paid", "What was measured", "Result as reported"],
           rows: [
-            [
-              "Dartford, UK, June 28, 2024",
-              "Element, a testing company, per Thunderstorm.tech",
-              "Not stated on the page",
-              "Exhaust gases from a Thunderstorm Generator-fitted engine, with and without the device. Engine type not given.",
-              "Carbon monoxide (CO) −97.1%, volatile organic compounds (VOCs) −99.9%, sulfur dioxide −84.8%, nitrogen oxides −6.5%. Oxygen 0.15% to 10.40%. CO₂ is not in the table.",
-            ],
             [
               "Clearwater, Florida, June 24, 2024",
               "Not named on the page",
@@ -1190,7 +1201,7 @@ export const explainers: Explainer[] = [
         heading: "What we could not verify",
         kind: "plain",
         body: [
-          "We could not open the full Element report, and we do not know who paid for it. The Clearwater page does not name who ran the test. We did not find the original data behind the UAE trial beyond the summary table.",
+          "The Clearwater page does not name who ran the test. We did not find the original data behind the UAE trial beyond the summary table. The Element report is a separate case: we have read it, and it is labeled lab-measured, seller-commissioned above.",
           "If you hold a full report, send it to us and we will read it and update this page.",
         ],
       },
@@ -1198,9 +1209,12 @@ export const explainers: Explainer[] = [
     sources: [
       { label: "Hall, W. (2026), Embry-Riddle Aeronautical University master’s thesis (measured)", href: "https://commons.erau.edu/edt/964/" },
       { label: "Thunderstorm.tech — Test Results (inventor’s side)", href: "https://thunderstorm.tech/technology/test-results" },
+      { label: "Strike Foundation — test reports (Element 2024 and ICAT 2026)", href: "https://www.strikefoundation.earth/test-reports" },
       { label: "Plasmoid Power — Test Results (inventor’s side)", href: "https://plasmoid-power.com/test-results" },
     ],
     related: [
+      { href: "/explainers/how-could-the-thunderstorm-generator-work/", label: "How could the Thunderstorm Generator actually work?" },
+      { href: "/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/", label: "Why 20% oxygen in the exhaust doesn’t mean it’s clean" },
       { href: "/explainers/embry-riddle-thunderstorm-generator-test/", label: "The Embry-Riddle test explained" },
       { href: "/explainers/thunderstorm-generator-critics/", label: "Critics and supporters, side by side" },
       { href: "/explainers/does-the-thunderstorm-generator-work/", label: "Does the Thunderstorm Generator work?" },
@@ -1556,7 +1570,7 @@ export const explainers: Explainer[] = [
         kind: "seller",
         body: [
           "The seller’s Thunderstorm.tech page reports CO 97.1% lower in a Dartford, UK test (June 28, 2024), 98.00% lower in a Clearwater, Florida test (June 24, 2024), and unchanged at 0.10% at Star Cement in the United Arab Emirates (UAE) (December 5–6, 2024).",
-          "These are reported by the seller. This site has not seen the full reports, and the conditions differ from test to test.",
+          "These are the seller’s published figures. We have now read the Dartford Element report: zero load, oxygen 10.4% versus 0.15% (air dilution), carbon monoxide still about 94% lower after that correction, and nitrogen oxides not lower. We have not seen the full Clearwater or United Arab Emirates reports. Conditions differ from test to test.",
         ],
       },
       {
@@ -1578,6 +1592,114 @@ export const explainers: Explainer[] = [
       { href: "/explainers/other-thunderstorm-generator-tests/", label: "All tests side by side" },
       { href: "/explainers/water-injection-in-engines/", label: "Water injection in engines: what’s known" },
       { href: "/glossary/", label: "Glossary" },
+    ],
+  },
+  {
+    slug: "how-could-the-thunderstorm-generator-work",
+    title: "How could the Thunderstorm Generator actually work?",
+    question: "How could the Thunderstorm Generator actually work?",
+    description:
+      "Four labeled tiers: what was measured, ordinary engine physics that can already explain those readings, frontier ideas that are untested but not disproven, and the inventor’s claim.",
+    published: "2026-12-11",
+    lede: "The meters show a real change in some tests. That does not, by itself, say which mechanism did it. This page sorts the possibilities into four labeled tiers.",
+    blocks: [
+      {
+        heading: "What was measured",
+        kind: "measured",
+        body: [
+          "Walker Hall’s 2026 master’s thesis (Master of Systems Engineering) at Embry-Riddle Aeronautical University weighed fuel on a small generator. With the air line on, fuel use fell from 35.27 to 31.86 milliliters per minute, a 9.67% lower fuel-use rate. With the device fitted but that air line off, fuel use was about 3% higher than the control: 36.34 milliliters per minute against 35.27. In an idle test, carbon monoxide (CO) fell by about 34%, while carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly. A one-vehicle road test was about 8.7% better economy, on hardware the manufacturer supplied, with only some cylinders connected and high winds on the retrofit runs.",
+          "Element Materials Technology tested a Honda 5500CL generator at zero load. Land Logical Ltd of Dartford commissioned the test. The laboratory measured concentrations only, with no exhaust flow and no fuel flow. Oxygen was 10.4% with the device and 0.15% without it, which shows air mixed into the sample. Carbon monoxide (CO) is still about 94% lower after that dilution is corrected. Nitrogen oxides (NOx) were not lower.",
+          "On 17 and 18 April 2026, ICAT, a testing laboratory in Manesar, India, ran a development test of a Thunderstorm Generator on a gasoline generator. Rockpecker Private Limited paid for the test. In our own words: the report describes lower fuel use and lower carbon monoxide (CO) and hydrocarbons (HC), with higher nitrogen oxides (NOx). It is a development test, not a certification. We are not copying tables, quotations, or figures from that report.",
+        ],
+      },
+      {
+        heading: "Ordinary physics that already explains the readings",
+        kind: "ordinary",
+        body: [
+          "Small carbureted engines are often set rich. Extra air that enters after the carburetor, where the carburetor never metered it, leans that mixture. In the thesis’s small-generator build, the cool stream is plumbed in between the carburetor and the motor. With that air line off, fuel use was about 3% higher. With it on, fuel use was 9.67% lower. The saving in that test showed up on the intake-air path.",
+          "Adding air to hot, rich exhaust can burn carbon monoxide (CO), hydrogen, and hydrocarbons (HC) that are still in the gas. Engines have used that method for decades. It fits a laboratory result where oxygen jumps and carbon monoxide falls sharply, while nitrogen oxides (NOx) do not fall.",
+          "Dilution is different from a cleaner burn. Air mixed into the sample raises oxygen (O₂) and lowers the concentration of other gases without fewer pollutants per unit of fuel. A concentration has to be corrected for that dilution, and the exhaust flow has to be measured, before it can be read as a real cut.",
+          "A 2026 development test in India reported lower fuel use and lower carbon monoxide and hydrocarbons, with higher nitrogen oxides. Higher nitrogen oxides, with lower carbon monoxide, is the ordinary signature of a rich mixture being leaned out. We are not reprinting that report’s figures.",
+        ],
+      },
+      {
+        heading: "Frontier ideas",
+        kind: "frontier",
+        body: [
+          "These ideas are untested on this device. They are not disproven. No test cited here measured temperature, pressure, light, or electric fields inside a running Thunderstorm Generator. The hardware described in the thesis does not include the energy source each idea needs. That is not the same as saying the idea is impossible.",
+          "Plasma-assisted combustion needs an electrical discharge that puts energy into the gas. The documented builds do not report one. Untested.",
+          "Strong cavitation, including light from a collapsing bubble (sonoluminescence), needs a deep pressure drop or a strong sound field. A bubbler stone under ordinary engine suction is not that setup. Untested.",
+          "A vortex tube that separates a hot stream from a cold stream (a Ranque–Hilsch tube) needs compressed gas. These flows are low pressure. Untested until both outlets are measured.",
+          "Plasmoids made by a plasma gun, and charge clusters that need a high-voltage pulse, belong to a different setup from the atmospheric-pressure hardware described so far. Untested here.",
+        ],
+      },
+      {
+        heading: "Inventor claim",
+        kind: "claim",
+        body: [
+          "Inventor claim: collapsing bubbles in the bubbler form plasmoids, and those plasmoids let the device use water as a fuel and change carbon in the exhaust. Large fuel cuts, often framed as 90% or more, and near-zero exhaust, stay claims. No test cited here measured plasmoids inside the device, or showed carbon leaving the exhaust without leaving in another measured form.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "Hall, W. (2026), Embry-Riddle Aeronautical University master’s thesis (measured)", href: "https://commons.erau.edu/edt/964/" },
+      { label: "Strike Foundation — test reports (Element 2024 and ICAT 2026)", href: "https://www.strikefoundation.earth/test-reports" },
+    ],
+    related: [
+      { href: "/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/", label: "Why 20% oxygen in the exhaust doesn’t mean it’s clean" },
+      { href: "/explainers/embry-riddle-thunderstorm-generator-test/", label: "What the Embry-Riddle test measured" },
+      { href: "/explainers/other-thunderstorm-generator-tests/", label: "Other Thunderstorm Generator tests" },
+      { href: "/study/#honest-numbers", label: "Study: Honest numbers" },
+    ],
+  },
+  {
+    slug: "why-oxygen-in-the-exhaust-doesnt-mean-its-clean",
+    title: "Why 20% oxygen in the exhaust doesn’t mean it’s clean",
+    question: "Why doesn’t a high oxygen reading mean the exhaust is clean?",
+    description:
+      "Dilution in plain English: added air raises oxygen and lowers concentrations without fewer pollutants per unit of fuel. You have to correct for dilution.",
+    published: "2026-12-11",
+    lede: "A high oxygen reading in an exhaust sample can mean air got into the sample. It does not, by itself, mean the engine made a clean exhaust.",
+    blocks: [
+      {
+        heading: "What a gas analyzer actually reports",
+        kind: "plain",
+        body: [
+          "A gas analyzer reports concentration: how much of a sample is each gas. Oxygen is O₂. Carbon monoxide is CO. Hydrocarbons are HC. Nitrogen oxides are NOx. The reading does not, by itself, say how much pollutant the engine made for each unit of fuel.",
+        ],
+      },
+      {
+        heading: "What dilution does",
+        kind: "ordinary",
+        body: [
+          "Ordinary air is rich in oxygen. A dilution check used with these exhaust readings takes air at about 20.9% oxygen. If oxygen in the sample climbs toward that, added air is in the sample.",
+          "Added air raises oxygen and lowers the concentration of carbon monoxide and other gases even when the engine made the same amount of them. You correct for dilution before you compare tests. You also need the exhaust flow, or a count of carbon in versus carbon out, before a lower concentration means fewer pollutants per unit of fuel.",
+        ],
+      },
+      {
+        heading: "A laboratory example",
+        kind: "lab",
+        body: [
+          "Element Materials Technology, commissioned by Land Logical Ltd, measured a Honda 5500CL generator at zero load. Oxygen was 10.4% with the device and 0.15% without it. That gap is air dilution. Carbon monoxide is still about 94% lower after the dilution correction. Nitrogen oxides were not lower.",
+        ],
+      },
+      {
+        heading: "Readings near 20% oxygen",
+        kind: "seller",
+        body: [
+          "A seller’s table for a United Arab Emirates test lists oxygen at 20.43% with the device. A public demonstration in October 2025 described oxygen above 20%. Those are not the university thesis. A reading near the oxygen in air is a reason to ask whether the sample was diluted, not a reason to call the exhaust clean.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "Strike Foundation — test reports (Element 2024)", href: "https://www.strikefoundation.earth/test-reports" },
+      { label: "Thunderstorm.tech — Test Results (seller’s table)", href: "https://thunderstorm.tech/technology/test-results" },
+      { label: "Hall, W. (2026), Embry-Riddle Aeronautical University master’s thesis (measured)", href: "https://commons.erau.edu/edt/964/" },
+    ],
+    related: [
+      { href: "/explainers/how-could-the-thunderstorm-generator-work/", label: "How could the Thunderstorm Generator actually work?" },
+      { href: "/explainers/other-thunderstorm-generator-tests/", label: "Other Thunderstorm Generator tests" },
+      { href: "/explainers/what-is-carbon-monoxide/", label: "What is carbon monoxide?" },
     ],
   },
 ];

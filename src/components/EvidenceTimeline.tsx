@@ -21,12 +21,16 @@ export default function EvidenceTimeline() {
             <span
               aria-hidden
               className={`absolute -left-[1.3rem] top-[1.05rem] h-2 w-2 rounded-full ${
-                t.label === "Measured"
+                t.label === "Measured" || t.label === "Lab-measured, seller-commissioned"
                   ? "bg-aurora"
-                  : "border border-dashed bg-transparent"
+                  : t.label === "Development test"
+                    ? "bg-mist-400"
+                    : "border border-dashed bg-transparent"
               }`}
               style={
-                t.label === "Measured"
+                t.label === "Measured" ||
+                t.label === "Lab-measured, seller-commissioned" ||
+                t.label === "Development test"
                   ? undefined
                   : { borderColor: "rgb(var(--fig-gold))" }
               }
@@ -39,9 +43,11 @@ export default function EvidenceTimeline() {
                 <span className="text-sm font-medium tracking-tight text-mist-50">{t.title}</span>
                 <span
                   className={
-                    t.label === "Measured"
+                    t.label === "Measured" || t.label === "Lab-measured, seller-commissioned"
                       ? "evidence-label evidence-label--measured"
-                      : "evidence-label evidence-label--claimed"
+                      : t.label === "Development test"
+                        ? "text-[11px] font-semibold uppercase tracking-[0.14em] text-mist-400"
+                        : "evidence-label evidence-label--claimed"
                   }
                 >
                   {t.label}

@@ -105,6 +105,8 @@ export const SITEMAP_ROUTES: { path: string; priority: number; changeFrequency: 
   { path: "/explainers/how-to-read-a-fuel-economy-claim/", priority: 0.6, changeFrequency: "monthly" },
   { path: "/explainers/water-injection-in-engines/", priority: 0.6, changeFrequency: "monthly" },
   { path: "/explainers/what-is-carbon-monoxide/", priority: 0.6, changeFrequency: "monthly" },
+  { path: "/explainers/how-could-the-thunderstorm-generator-work/", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/", priority: 0.7, changeFrequency: "monthly" },
   { path: "/sources/", priority: 0.7, changeFrequency: "monthly" },
   { path: "/services/", priority: 0.7, changeFrequency: "monthly" },
   { path: "/study-pack/", priority: 0.7, changeFrequency: "monthly" },

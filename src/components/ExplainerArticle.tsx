@@ -16,6 +16,9 @@ const interactive = {
 
 const kindLabel = {
   measured: "Measured",
+  lab: "Lab-measured, seller-commissioned",
+  ordinary: "Ordinary physics",
+  frontier: "Frontier idea",
   claim: "Inventor claim",
   seller: "Seller claim",
   commentary: "Outside commentary",
@@ -67,7 +70,7 @@ export default function ExplainerArticle({ e }: { e: Explainer }) {
           <section className={b.table ? undefined : "max-w-2xl"}>
             <p
               className={
-                b.kind === "measured"
+                b.kind === "measured" || b.kind === "lab"
                   ? "evidence-label evidence-label--measured"
                   : b.kind === "claim" || b.kind === "seller"
                     ? "evidence-label evidence-label--claimed"
