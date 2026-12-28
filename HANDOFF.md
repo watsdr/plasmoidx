@@ -93,6 +93,8 @@ NEXT_PUBLIC_GSC_VERIFICATION=<token> npm run build   # must exit 0; refreshes ou
 
 ## What’s live (as of 2026-10-11)
 
+**Update 2026-12-28:** [PR #16](https://github.com/watsdr/plasmoidx/pull/16) (reading flow, wording, and the two research explainers) was merged into `main` as `98279a9` after Derek approved “Merge and deploy PR #16”, and deployed live by deploy.yml [run 52383994563](https://github.com/watsdr/plasmoidx/actions/runs/52383994563) (success; 230 files uploaded, 35 stale `_next` files pruned, under the 50 cap; IndexNow HTTP 200 for 37 URLs). Live checks: `/`, `/explainers/`, `/explainers/how-could-the-thunderstorm-generator-work/` and `/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/` all return HTTP 200 with the expected H1, and their visible text matches a local build of `98279a9` (the only difference is the newsletter block, which the Actions build adds from a repo variable). There are now 26 explainer pages under `/explainers/`. Earlier ships since 2026-10-11 include the newsletter signup, security headers (PR #8), and PRs #11, #12 and #13.
+
 Shipped on https://plasmoidx.com (deploy via GitHub Actions → SFTP):
 
 - Everything from the 2026-09-21 baseline: motion splash + Soft Lift; Home scrollytelling; Device / Services / Study / Sources / Learn / Study Pack / Glossary / FAQ; Study command palette (`/` · ⌘K/Ctrl+K) + header Search + FAB; idle-deferred chrome; CTA/nav micro-interactions; OG/Twitter cards; contrast / link-underline a11y
@@ -138,15 +140,17 @@ Note: Perf swings with Namecheap TTFB/TLS (~200 ms handshake). Prefer two runs i
 
 ## Suggested next (Derek picks)
 
-1. **Review draft PR #16** (https://github.com/watsdr/plasmoidx/pull/16) on `cursor/reading-flow-wording-6780` — wording quotes plus the new mechanism and oxygen explainers are in the PR body. Do not merge and do not deploy until Derek approves the wording. No ICAT percentages are on the site.
-2. **Review draft PR #14** (https://github.com/watsdr/plasmoidx/pull/14) — contrast-token tests only. Still draft; not merged, not deployed.
-3. **Facebook Scrape Again** for explainer URLs (Derek) — per-page OG cards at `/og/explainers/<slug>.png`.
+1. **Review draft PR #14** (https://github.com/watsdr/plasmoidx/pull/14) — contrast-token tests only. Still draft; not merged, not deployed. Re-check it against `main` now that PR #16 is merged.
+2. **GoatCounter read-only API key** — the weekly traffic summary is paused at Derek’s request until he has the key.
+3. **Request indexing in Search Console** for the two new explainer URLs (Derek) — IndexNow already submitted them on deploy.
 4. **Optional Cloudflare CDN** in front for TLS/TTFB (Derek’s decision).
-5. **`docs/SOCIAL-POSTS.md`** — 5 drafts ready; not posted yet. Weekly GoatCounter summary still runs Mondays **8:04 AM ET**; no action unless it fails.
+5. **`docs/SOCIAL-POSTS.md`** — drafts ready; not posted yet. Facebook stays out for now.
 
 ---
 
 ## Session log (append, newest first)
+
+- **2026-12-28** — PR #16 merged and deployed live, with Derek’s approval (“Merge and deploy PR #16”). The draft was marked ready, then merged with a merge commit `98279a92253368a3f19e4ebde7d63e8edd150487` (repo style, same as PRs #12 and #13). Deployed from `main` with deploy.yml run 52383994563 (https://github.com/watsdr/plasmoidx/actions/runs/52383994563), conclusion success, finished about 4:00 PM ET. Live: `/` (H1 “Thunderstorm Generator: what was measured, and what is only claimed.”), `/explainers/` (H1 “Explainers: quick answers”), `/explainers/how-could-the-thunderstorm-generator-work/` (H1 “How could the Thunderstorm Generator actually work?”) and `/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/` (H1 “Why 20% oxygen in the exhaust doesn’t mean it’s clean”) all HTTP 200; visible text matches the `98279a9` build apart from the newsletter block. New OG cards for both explainers return 200. No content or claim changes were made in this ship beyond what PR #16 already contained. PR #14 is still an open draft.
 
 - **2026-12-14** — Same draft PR #16, still not merged and not deployed. Added two explainers from the Dec 11 research report, using only figures in that report: “How could the Thunderstorm Generator actually work?” (measured, ordinary physics, frontier ideas, inventor claim) and “Why 20% oxygen in the exhaust doesn’t mean it’s clean.” Element (UK) rows are now “Lab-measured, seller-commissioned” (zero load; oxygen 10.4% vs 0.15%; CO still about 94% lower after dilution correction; NOx not lower). Hall’s air-line-off arm is about 3% more fuel (36.34 vs 35.27 mL/min) beside the existing 9.67% figure. ICAT (17–18 April 2026, Manesar, paid by Rockpecker) is described in our own words with no copied figures or percentages, and linked to https://www.strikefoundation.earth/test-reports. No UV wavelength added. Contrast tokens unchanged.
 

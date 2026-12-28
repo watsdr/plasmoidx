@@ -16,7 +16,7 @@ Repo: https://github.com/watsdr/plasmoidx (branch `main`)
 - After every ship/session end: update `HANDOFF.md` before handing back (Derek-required hygiene).
 
 ## Current task
-Draft PR #16 (https://github.com/watsdr/plasmoidx/pull/16) on branch `cursor/reading-flow-wording-6780` is the reading-flow and wording pass. It is not merged and not deployed. Wait for Derek to approve the wording quotes in that PR before any merge or deploy. Do not invent measured results.
+PR #16 (reading flow, wording, and the two research explainers) was merged into `main` as `98279a9` and deployed live on 2026-12-28 with Derek’s approval. Next open item: draft PR #14 (contrast-token tests) is still unmerged; do not merge or deploy anything without Derek’s approval. Do not invent measured results.
 
 ## When finished
 - **Required:** update `HANDOFF.md` (session log + what’s live + suggested next) before stopping or handing back.
