@@ -138,15 +138,19 @@ Note: Perf swings with Namecheap TTFB/TLS (~200 ms handshake). Prefer two runs i
 
 ## Suggested next (Derek picks)
 
-1. **Review draft PR #12** (https://github.com/watsdr/plasmoidx/pull/12) — visual-spec-v2 control borders + measured/claimed style. Draft only; not merged, not deployed.
-2. **Facebook Scrape Again** for explainer URLs (Derek) — new per-page OG cards at `/og/explainers/<slug>.png`.
-3. **Optional Cloudflare CDN** in front for TLS/TTFB (Derek’s decision).
-4. **`docs/SOCIAL-POSTS.md`** — 5 drafts ready; not posted yet.
-5. Weekly **GoatCounter** summary routine runs Mondays **8:04 AM ET** in PlasmoidX (Grok Bot); no action unless it fails. Home mobile Performance is **88–96** (host TTFB-bound).
+1. **Review draft PR #16** (https://github.com/watsdr/plasmoidx/pull/16) on `cursor/reading-flow-wording-6780` — wording quotes plus the new mechanism and oxygen explainers are in the PR body. Do not merge and do not deploy until Derek approves the wording. No ICAT percentages are on the site.
+2. **Review draft PR #14** (https://github.com/watsdr/plasmoidx/pull/14) — contrast-token tests only. Still draft; not merged, not deployed.
+3. **Facebook Scrape Again** for explainer URLs (Derek) — per-page OG cards at `/og/explainers/<slug>.png`.
+4. **Optional Cloudflare CDN** in front for TLS/TTFB (Derek’s decision).
+5. **`docs/SOCIAL-POSTS.md`** — 5 drafts ready; not posted yet. Weekly GoatCounter summary still runs Mondays **8:04 AM ET**; no action unless it fails.
 
 ---
 
 ## Session log (append, newest first)
+
+- **2026-12-14** — Same draft PR #16, still not merged and not deployed. Added two explainers from the Dec 11 research report, using only figures in that report: “How could the Thunderstorm Generator actually work?” (measured, ordinary physics, frontier ideas, inventor claim) and “Why 20% oxygen in the exhaust doesn’t mean it’s clean.” Element (UK) rows are now “Lab-measured, seller-commissioned” (zero load; oxygen 10.4% vs 0.15%; CO still about 94% lower after dilution correction; NOx not lower). Hall’s air-line-off arm is about 3% more fuel (36.34 vs 35.27 mL/min) beside the existing 9.67% figure. ICAT (17–18 April 2026, Manesar, paid by Rockpecker) is described in our own words with no copied figures or percentages, and linked to https://www.strikefoundation.earth/test-reports. No UV wavelength added. Contrast tokens unchanged.
+
+- **2026-12-11** — Reading-flow and wording draft (https://github.com/watsdr/plasmoidx/pull/16, branch `cursor/reading-flow-wording-6780`; not merged, not deployed). PRs #12 and #13 are already merged on `main`; this pass does not deploy them. Degree name spelled out as master’s thesis (Master of Systems Engineering). Resonator copy now says outer sphere, middle sphere, and central core, sized 4∶3∶2 (the “tiny central core” line is gone). Flashcard and glossary RFEU path is `259.2 × 500` with the minus kept on the melting point (−259.2 °C). Plasmoid-gun caption notes it is separate from the thesis’s “Vajra” (the retrofit vortex unit). Reading path: Next read on Home, Study, Device, Explainers, and Sources; claims compare leads with measured, solid aurora vs dashed gold. No measured numbers changed. Contrast tokens unchanged (`--border-strong`, `--claimed-label`).
 
 - **2026-11-11** — Image accuracy v3 (DRAFT, branch `cursor/image-accuracy-v3`, stacked on draft PR #12; not merged, not deployed). Checked 28 figures/figure groups against the Hall 2026 thesis (full text), WO2025158126A1 and Thunderstorm.tech test results. Fixed 8: resonator spheres redrawn to 4∶3∶2 with exhaust anticlockwise in the outer cavity, cool stream clockwise in the inner cavity, intake outlet at the exhaust end (NestedSpheres, SiteVisuals, DeviceSystemFlow, DeviceBeats glyphs + lab text); claim chips on SiteVisuals now dashed gold; chart legend "Hatched" → "Dashed-outline"; no stub bar at 0%; old AI rasters dropped from sw.js precache (v17). 4 unverified (Alpha–Omega MeV values, Vajra cone geometry, RFEU sign, MOE 16×8). No measured numbers changed. Report: /workspace/plasmoidx-image-audit/findings.md (not in git).
 

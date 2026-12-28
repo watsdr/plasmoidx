@@ -25,7 +25,7 @@ const INITIAL: Card[] = [
   {
     id: "rfeu",
     q: "What is RFEU 129,600?",
-    a: "Resonant Frequency Energy Unit (RFEU) — a building-block energy unit tied to protium (simple hydrogen). One path: −259.2 × 500.",
+    a: "Resonant Frequency Energy Unit (RFEU) — a building-block energy unit tied to protium (simple hydrogen). One path: 259.2 × 500 (protium melts at −259.2 °C).",
   },
   {
     id: "charge",

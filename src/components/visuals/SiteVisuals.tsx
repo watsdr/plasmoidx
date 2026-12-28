@@ -227,7 +227,7 @@ export function VajraVisual({ caption }: { caption?: ReactNode }) {
       id="vis-vajra"
       viewH={340}
       title="Vajra quadrature (plasmoid gun), teaching model"
-      desc="Simplified teaching model from inventor notes: four cones on a base tier point outward in a plus shape. Four more cones on an upper tier sit above them in the same plus layout. Connectors hold the tiers in line on a square base."
+      desc="Simplified teaching model from inventor notes: four cones on a base tier point outward in a plus shape. Four more cones on an upper tier sit above them in the same plus layout. Connectors hold the tiers in line on a square base. This plasmoid-gun figure is separate from the thesis’s use of “Vajra,” which names the retrofit vortex unit."
       caption={caption}
     >
       <Chip text="Inventor claim · teaching model" />

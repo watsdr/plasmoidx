@@ -23,6 +23,18 @@ export const STUDY_ROUTES: StudyRoute[] = [
     keywords: "embry riddle thesis meter results test",
   },
   {
+    href: "/explainers/how-could-the-thunderstorm-generator-work/",
+    title: "How could the Thunderstorm Generator actually work?",
+    hint: "Measured, ordinary physics, frontier ideas, inventor claim",
+    keywords: "mechanism how it works leaning dilution frontier",
+  },
+  {
+    href: "/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/",
+    title: "Why 20% oxygen in the exhaust doesn’t mean it’s clean",
+    hint: "Dilution: added air is not a cleaner burn",
+    keywords: "oxygen dilution exhaust o2 clean",
+  },
+  {
     href: "/explainers/does-the-thunderstorm-generator-work/",
     title: "Does the Thunderstorm Generator work? Claims vs meter",
     hint: "Explainer",

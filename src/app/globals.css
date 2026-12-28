@@ -142,8 +142,8 @@ body {
 }
 
 :focus-visible {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 2px;
+  outline: 2px solid rgb(var(--aurora));
+  outline-offset: 3px;
 }
 
 :focus:not(:focus-visible) {
@@ -303,7 +303,7 @@ html.js-motion .reveal.reveal-in {
   .fluid-display {
     font-size: clamp(1.875rem, 1.4rem + 2.2vw, 3rem);
     letter-spacing: -0.03em;
-    line-height: 1.12;
+    line-height: 1.2;
   }
 
   .fluid-title {
@@ -459,9 +459,7 @@ html.js-motion .reveal.reveal-in {
   }
 
   .field-input:focus {
-    @apply outline-none;
-    border-color: color-mix(in srgb, rgb(var(--aurora)) 55%, transparent);
-    box-shadow: 0 0 0 3px color-mix(in srgb, rgb(var(--aurora)) 14%, transparent);
+    border-color: rgb(var(--aurora));
   }
 
   .field-input[aria-invalid="true"] {
@@ -872,8 +870,8 @@ html[data-theme="light"] {
   transform: translateY(-1px);
 }
 .cmd-palette-fab:focus-visible {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 2px;
+  outline: 2px solid rgb(var(--aurora));
+  outline-offset: 3px;
 }
 .cmd-palette-fab-keys {
   font-size: 0.75rem;
@@ -950,8 +948,8 @@ html[data-theme="light"] {
   border-color: color-mix(in srgb, rgb(var(--aurora)) 35%, transparent);
 }
 .cmd-palette-esc:focus-visible {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 2px;
+  outline: 2px solid rgb(var(--aurora));
+  outline-offset: 3px;
 }
 .cmd-palette-list {
   max-height: min(22rem, 50vh);
@@ -973,8 +971,8 @@ html[data-theme="light"] {
   background: color-mix(in srgb, rgb(var(--aurora)) 10%, transparent);
 }
 .cmd-palette-item:focus-visible {
-  outline: 2px solid var(--focus-ring);
-  outline-offset: 1px;
+  outline: 2px solid rgb(var(--aurora));
+  outline-offset: 2px;
 }
 .cmd-palette-item-title {
   font-size: 0.875rem;
@@ -1147,6 +1145,32 @@ footer {
   }
   body {
     padding-bottom: 3.5rem;
+  }
+}
+
+/* Continuation link at the end of a reading page. Static; no motion. */
+.next-read {
+  max-width: 40rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid color-mix(in srgb, rgb(var(--ink-600)) 40%, transparent);
+}
+
+/* Measured = solid aurora bar. Inventor claim = dashed gold bar. Shape differs, not color alone. */
+.measured-rule {
+  border-left: 2px solid rgb(var(--aurora));
+  padding-left: 0.75rem;
+}
+.claim-rule {
+  border-left: 2px dashed rgb(var(--fig-gold));
+  padding-left: 0.75rem;
+}
+
+/* Phones: long-form paragraphs at 16px. Desktop sizes stay as written. */
+@media (max-width: 639px) {
+  main p.text-sm.leading-relaxed {
+    font-size: 1rem;
+    line-height: 1.7;
   }
 }
 

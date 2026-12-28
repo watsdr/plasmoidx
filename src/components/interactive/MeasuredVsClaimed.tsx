@@ -3,17 +3,21 @@
 import { useId, useRef, useState, type KeyboardEvent } from "react";
 import { BAR_MEASURE, EVIDENCE_LABELS, metrics, SRC, type EvidenceRow } from "@/lib/evidence";
 
-const kindText = { measured: EVIDENCE_LABELS.measured, seller: EVIDENCE_LABELS.seller } as const;
+const kindText = {
+  measured: EVIDENCE_LABELS.measured,
+  seller: EVIDENCE_LABELS.seller,
+  lab: EVIDENCE_LABELS.lab,
+} as const;
 
 function Row({ r }: { r: EvidenceRow }) {
-  const measured = r.kind === "measured";
+  const solid = r.kind === "measured" || r.kind === "lab";
   return (
     <li className="py-3">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <p className="text-sm font-medium tracking-tight text-mist-50">{r.test}</p>
         <span
           className={
-            measured
+            solid
               ? "evidence-label evidence-label--measured"
               : "evidence-label evidence-label--claimed"
           }
@@ -29,7 +33,7 @@ function Row({ r }: { r: EvidenceRow }) {
               <span className="w-12 shrink-0 text-xs text-mist-400">{lab}</span>
               <div className="ev-track h-2.5 flex-1 overflow-hidden rounded-full">
                 <div
-                  className="ev-bar ev-bar-seller h-full rounded-full"
+                  className={`ev-bar h-full rounded-full ${solid ? "ev-bar-measured" : "ev-bar-seller"}`}
                   style={{ width: `${(r.levels![i] / 25) * 100}%` }}
                 />
               </div>
@@ -42,7 +46,7 @@ function Row({ r }: { r: EvidenceRow }) {
         <div className="ev-track mt-2 h-2.5 overflow-hidden rounded-full" aria-hidden>
           {r.magnitude > 0 ? (
             <div
-              className={`ev-bar h-full rounded-full ${measured ? "ev-bar-measured" : "ev-bar-seller"}`}
+              className={`ev-bar h-full rounded-full ${solid ? "ev-bar-measured" : "ev-bar-seller"}`}
               style={{ width: `${r.magnitude}%` }}
             />
           ) : null}
@@ -106,9 +110,10 @@ export default function MeasuredVsClaimed() {
         Measured vs claimed
       </p>
       <p className="mt-1 max-w-2xl text-xs leading-relaxed text-mist-400">
-        Solid bars are measured in the university thesis. Dashed-outline bars
-        are numbers the seller reports on Thunderstorm.tech; we have not seen the
-        full reports. Pick a result:
+        Solid bars are the university thesis, or a laboratory report we have
+        read (labeled lab-measured, seller-commissioned). Dashed-outline bars
+        are numbers the seller reports for tests whose full reports we have
+        not read. Pick a result:
       </p>
 
       <div role="tablist" aria-label="Result to compare" className="mt-4 flex flex-wrap gap-2">

@@ -33,7 +33,7 @@ Every page opens with two beats:
 | retrofit (the hardware added to an engine) | kit (only when talking about a purchased kit) |
 | plasmoid (lowercase) | Plasmoid (mid-sentence) |
 | EVO — Exotic Vacuum Occurrence (Strike's term for a plasmoid) | energetic vacuum object |
-| the Embry-Riddle test (first mention: "an Embry-Riddle Aeronautical University master's (M.S.) thesis (2026)") | Embry-Riddle meter, Embry-Riddle-style numbers |
+| the Embry-Riddle test (first mention: "an Embry-Riddle Aeronautical University master's thesis (Master of Systems Engineering, 2026)") | Embry-Riddle meter, Embry-Riddle-style numbers |
 | the Embry-Riddle test / thesis test / measurement (never "independent meter": the manufacturer supplied the road-test hardware, so say so where relevant) | independent meter, university meter reading, meter block |
 | ionizer → bubbler → resonator (the three parts, in that order) | three beats (except Device/Study lab names) |
 | bubbler (plasmoid generator) on first mention | plasmoid generator / bubbler |
@@ -53,11 +53,15 @@ Every page opens with two beats:
 - **Seller claim** — a number published by the seller (for example the Thunderstorm.tech test-results page), shown as reported and never as measured. Distinct from **Inventor claim**, which covers the inventor's statements and model. Used in the interactive graphics (`src/lib/evidence.ts`); always name the seller's page as the source.
 - **Outside commentary** — a critic's, journalist's or reference writer's view. Attribute it by name and date; never repeat personal allegations about a person.
 - **Plain definition** — a definition or site note.
+- **Lab-measured, seller-commissioned** — a laboratory report we have read, paid for on the seller’s side. Not the university thesis, and not an unread seller table.
+- **Ordinary physics** — textbook engine physics that can already explain a reading. Neutral label, not the measured style.
+- **Frontier idea** — untested on this device, and not disproven. Neutral label. Do not dismiss it, and do not style it as measured.
+- Do not publish figures, tables, or quotations from the ICAT 2026 development test. Describe it in our own words and link the Strike Foundation test-reports page. Do not state an ultraviolet (UV) wavelength.
 
 ## Acronyms
 
 Spell out on first use on each page, then use the short form: "carbon monoxide (CO)",
-"ultraviolet (UV)", "Exotic Vacuum Occurrence (EVO)", "master's (M.S.) thesis".
+"ultraviolet (UV)", "Exotic Vacuum Occurrence (EVO)". On first mention of Walker Hall’s Embry-Riddle thesis, write "master's thesis (Master of Systems Engineering)". Do not abbreviate that degree as M.S.
 Exceptions that need no expansion: FAQ, PDF, US, DIY.
 
 ## Numbers
