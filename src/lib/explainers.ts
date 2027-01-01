@@ -17,6 +17,8 @@ export type Explainer = {
   description: string;
   /** ISO date for Article JSON-LD */
   published?: string;
+  /** Short plain-English answer shown first, for readers and AI summaries. Facts already on this page only. */
+  answer: string;
   lede: string;
   blocks: ExplainerBlock[];
   /** Optional cited sources, shown as a Sources block */
@@ -38,7 +40,10 @@ export const explainers: Explainer[] = [
     question: "What is a plasmoid, in plain English?",
     description:
       "A plasmoid explained simply: a self-built, donut-shaped bit of plasma. How it forms in Bendall’s model, what EVO (Exotic Vacuum Occurrence) means, and what is measured vs claimed.",
+    published: "2026-10-10",
     lede: "A plasmoid is a small, self-built, donut-shaped plasma that holds its own shape. In Malcolm Bendall’s study material it is also called an EVO (Exotic Vacuum Occurrence). It matters because the whole Thunderstorm Generator story is built around it.",
+    answer:
+      "A plasmoid is a small, self-built, donut-shaped plasma that holds its own shape. In Malcolm Bendall’s study material it is also called an EVO (Exotic Vacuum Occurrence). It matters because the whole Thunderstorm Generator story is built around it.",
     blocks: [
       {
         heading: "The short answer",
@@ -78,7 +83,10 @@ export const explainers: Explainer[] = [
     question: "Plasmoid vs plasma — what’s the difference?",
     description:
       "Plasma vs plasmoid in plain English: plasma is the state; a plasmoid is a self-contained, donut-shaped piece of it. Plus how this site uses the word.",
+    published: "2026-10-10",
     lede: "Plasma is the material. A plasmoid is a shape that material can take — a self-contained, donut-shaped piece that holds itself together. Knowing the difference makes the rest of the inventor’s material easier to follow.",
+    answer:
+      "Plasma is the material. A plasmoid is a shape that material can take — a self-contained, donut-shaped piece that holds itself together. Knowing the difference makes the rest of the inventor’s material easier to follow.",
     blocks: [
       {
         heading: "Plasma",
@@ -116,7 +124,10 @@ export const explainers: Explainer[] = [
     question: "What is the Thunderstorm Generator and does it work?",
     description:
       "Malcolm Bendall’s Thunderstorm Generator explained simply: three parts (ionizer, bubbler, resonator), what the inventor claims, and what the Embry-Riddle test measured.",
+    published: "2026-10-10",
     lede: "The Thunderstorm Generator is Malcolm Bendall’s name for an engine retrofit with three parts. Here is what each does, what is claimed, and what was measured.",
+    answer:
+      "The Thunderstorm Generator is Malcolm Bendall’s engine retrofit with three parts: an ionizer, a bubbler (plasmoid generator), and a resonator. The Embry-Riddle test measured a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) in an idle test. Large fuel and exhaust figures stay labeled inventor claims.",
     blocks: [
       {
         heading: "Three beats",
@@ -159,7 +170,10 @@ export const explainers: Explainer[] = [
     question: "What is Bendall’s MSAART?",
     description:
       "MSAART (Molten Sea Ark Atomic Reconstruction Technology) explained in plain English: what the name means, how it links to plasmoids, and what is model vs measured.",
+    published: "2026-10-10",
     lede: "MSAART stands for Molten Sea Ark Atomic Reconstruction Technology — Malcolm Bendall’s research framework behind the plasmoid and atom picture. You will see the name often, so it helps to know what it covers and what it does not prove.",
+    answer:
+      "MSAART stands for Molten Sea Ark Atomic Reconstruction Technology — Malcolm Bendall’s research framework behind the plasmoid and atom picture. You will see the name often, so it helps to know what it covers and what it does not prove.",
     blocks: [
       {
         heading: "The name",
@@ -203,6 +217,8 @@ export const explainers: Explainer[] = [
       "The Embry-Riddle thesis on the Thunderstorm Generator in plain English: a 9.67% lower fuel-use rate on a small generator, about 34% less carbon monoxide at idle, and what that does not prove.",
     published: "2026-10-10",
     lede: "An Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering) tested Thunderstorm Generator retrofit hardware. The manufacturer, Plasmoid Power, supplied the hardware for the road test. Here is what it found, in plain numbers, and where its reach stops.",
+    answer:
+      "The Embry-Riddle test found a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) in an idle test, while carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly. The one-vehicle road test was about 8.7% better fuel economy. Those figures are under the conditions tested. They do not prove the larger inventor claims.",
     blocks: [
       {
         heading: "The headline numbers",
@@ -256,6 +272,8 @@ export const explainers: Explainer[] = [
       "Does Malcolm Bendall’s Thunderstorm Generator work? Each inventor claim side by side with what the Embry-Riddle test measured, in plain English.",
     published: "2026-10-10",
     lede: "Short answer: the Embry-Riddle thesis test saw a real but modest effect. The big claims are a different matter. Here is each claim next to what was measured.",
+    answer:
+      "Short answer: the Embry-Riddle thesis test saw a real but modest effect — a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle. The big inventor claims, such as 90% or more fuel savings, are a different matter and stay labeled claims.",
     blocks: [
       {
         heading: "Fuel use",
@@ -308,6 +326,8 @@ export const explainers: Explainer[] = [
       "EVO explained simply: the term Strike Foundation uses for a self-built, donut-shaped plasmoid. Where the name comes from, how it is said to form, and what is measured.",
     published: "2026-10-10",
     lede: "EVO, short for Exotic Vacuum Occurrence, is another name for a plasmoid in Malcolm Bendall’s study material: a small, self-built, donut-shaped plasma that holds its own shape. The term shows up often in Strike Foundation material, so it helps to know it.",
+    answer:
+      "EVO, short for Exotic Vacuum Occurrence, is another name for a plasmoid in Malcolm Bendall’s study material: a small, self-built, donut-shaped plasma that holds its own shape. The term shows up often in Strike Foundation material, so it helps to know it.",
     blocks: [
       {
         heading: "What the letters mean",
@@ -348,6 +368,8 @@ export const explainers: Explainer[] = [
       "The water bubbler, or plasmoid generator, explained in plain English: air through a water column, collapsing bubbles (cavitation), and what is claimed vs measured.",
     published: "2026-10-10",
     lede: "The bubbler is the middle of the Thunderstorm Generator’s three parts. Air rises through water, bubbles collapse, and — in the inventor’s model — plasmoids are born.",
+    answer:
+      "The bubbler is the middle of the Thunderstorm Generator’s three parts. Air rises through water and bubbles collapse. In the inventor’s model, that is where plasmoids are born. The Embry-Riddle test measured the whole retrofit, not the bubbler alone.",
     blocks: [
       {
         heading: "What it is",
@@ -389,6 +411,8 @@ export const explainers: Explainer[] = [
       "The Thunderstorm Generator air ionizer explained: ultraviolet (UV) light pretreats incoming air before the water bubbler. What it does, what is claimed, what is measured.",
     published: "2026-10-10",
     lede: "The ionizer is the first of the Thunderstorm Generator’s three parts. It pretreats incoming air with ultraviolet light before that air reaches the water. It matters because, in the inventor’s model, it sets up the next step.",
+    answer:
+      "The ionizer is the first of the Thunderstorm Generator’s three parts. It pretreats incoming air with ultraviolet (UV) light before that air reaches the water. In the inventor’s model, that sets up the next step. No separate measurement of the ionizer’s share is cited on this site.",
     blocks: [
       {
         heading: "What it is",
@@ -428,6 +452,8 @@ export const explainers: Explainer[] = [
       "The catalytic tornado resonator explained: nested contra-rotating (CTR) spheres, opposing spins, and the calm zero-plane between them — model vs measured.",
     published: "2026-10-10",
     lede: "The resonator is the last of the Thunderstorm Generator’s three parts: a chamber of nested spheres where two flows spin opposite ways. In the inventor’s model, this is where the energy is harvested.",
+    answer:
+      "The resonator is the last of the Thunderstorm Generator’s three parts: a chamber of nested spheres where two flows spin opposite ways. Hot exhaust enters one end, and the cool stream leaves by pipe to the engine’s intake, just after the carburetor. In the inventor’s model, this is where the energy is harvested.",
     blocks: [
       {
         heading: "What it is",
@@ -468,6 +494,8 @@ export const explainers: Explainer[] = [
       "Protium is the common form of hydrogen (one proton). How Bendall’s study path runs from water to protium, and why water-as-fuel stays a labeled claim.",
     published: "2026-10-10",
     lede: "Protium is ordinary hydrogen: one proton, no neutrons. It is the most common hydrogen there is, and it sits at the center of Bendall’s claimed energy path.",
+    answer:
+      "Protium is ordinary hydrogen: one proton, no neutrons. It is the most common hydrogen there is. In Bendall’s claimed energy path, water (protium) is the real fuel and petrol is kindling. That water-as-fuel idea stays a labeled claim. The Embry-Riddle test did not verify a closed water or protium cycle.",
     blocks: [
       {
         heading: "The plain definition",
@@ -508,6 +536,8 @@ export const explainers: Explainer[] = [
       "Why 518,400 shows up in Malcolm Bendall’s material: how it is built, the 51.84° angle, and why this site treats the number locks as model, not proof.",
     published: "2026-10-10",
     lede: "518,400 is the core “number lock” in Bendall’s study material; this site calls it Time’s mould. Here is how it is built and how much weight it can bear.",
+    answer:
+      "518,400 is the core number lock in Bendall’s study material. This site calls it Time’s mould. It is built by multiplying 1 × 2 × 3 × 4 × 5 × 6 × 8 × 9 × 10, leaving out 7. Neat arithmetic is not evidence of physics. This site treats the locks as the inventor’s design language.",
     blocks: [
       {
         heading: "How the number is built",
@@ -548,6 +578,8 @@ export const explainers: Explainer[] = [
       "Who Malcolm Bendall is, using only his foundation’s own words and published records: Australian inventor, geochemist, and the name behind the Thunderstorm Generator. Claims labeled.",
     published: "2026-10-15",
     lede: "Malcolm Bendall is an Australian inventor and geochemist. His name is attached to the Thunderstorm Generator and to a body of study material called MSAART. This page sticks to what his own foundation says and what published records show, and it keeps every claim labeled.",
+    answer:
+      "Malcolm Bendall is an Australian inventor and geochemist. His name is attached to the Thunderstorm Generator and to a body of study material called MSAART. This page sticks to what his own foundation says and what published records show, and it keeps every claim labeled.",
     blocks: [
       {
         heading: "The short version",
@@ -625,6 +657,8 @@ export const explainers: Explainer[] = [
       "A plain-English answer: the Thunderstorm Generator is real hardware sold as a $735 kit with no guarantee of results. One university thesis measured modest effects; the seller’s much bigger numbers are unverified.",
     published: "2026-10-20",
     lede: "Short answer: the Thunderstorm Generator is real hardware that is sold today, as a do-it-yourself kit for small gasoline generators listed at $735 plus delivery, with no guarantee of results. One university master’s thesis measured modest effects (a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle), while the much bigger numbers on the seller’s site have not been confirmed by anyone else we could find.",
+    answer:
+      "Short answer: the Thunderstorm Generator is real hardware that is sold today, as a do-it-yourself kit for small gasoline generators listed at $735 plus delivery, with no guarantee of results. One university master’s thesis measured modest effects (a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle), while the much bigger numbers on the seller’s site have not been confirmed by anyone else we could find.",
     blocks: [
       {
         heading: "What “scam” would mean, and what can be checked",
@@ -746,6 +780,8 @@ export const explainers: Explainer[] = [
       "The Thunderstorm Generator kit in plain English: $735 plus delivery, what is in the box, what it fits, the seller’s own warnings, what installing it involves, and what measurement shows.",
     published: "2026-10-21",
     lede: "The Thunderstorm Generator kit is sold through Thunderstorm.tech for $735 in U.S. dollars plus delivery, for small gasoline generators up to about 12 kilowatts (kW). It comes with no guarantee of fuel or emission results, and the one university test this site cites measured modest effects: a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle.",
+    answer:
+      "The Thunderstorm Generator kit is sold through Thunderstorm.tech for $735 in U.S. dollars plus delivery, for small gasoline generators up to about 12 kilowatts (kW). It comes with no guarantee of fuel or emission results, and the one university test this site cites measured modest effects: a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle.",
     blocks: [
       {
         heading: "Price and how to order",
@@ -861,6 +897,8 @@ export const explainers: Explainer[] = [
       "Episode #1897 of the Joe Rogan Experience (November 10, 2022) is where many people first heard of Malcolm Bendall. What Randall Carlson said, with timestamps, and what has been measured since.",
     published: "2026-10-21",
     lede: "Many people first heard of Malcolm Bendall on episode #1897 of the Joe Rogan Experience, released November 10, 2022, when guest Randall Carlson described Bendall’s work in a conversation with Graham Hancock. Bendall was not a guest on that episode; Carlson relayed claims that this site has not verified, and since then one university thesis has measured modest effects from Thunderstorm Generator hardware.",
+    answer:
+      "Many people first heard of Malcolm Bendall on episode #1897 of the Joe Rogan Experience, released November 10, 2022, when guest Randall Carlson described Bendall’s work in a conversation with Graham Hancock. Bendall was not a guest on that episode; Carlson relayed claims that this site has not verified, and since then one university thesis has measured modest effects from Thunderstorm Generator hardware.",
     blocks: [
       {
         heading: "What the episode was",
@@ -936,6 +974,8 @@ export const explainers: Explainer[] = [
       "The seller’s Thunderstorm Generator test results in plain English: Dartford, Clearwater, Star Cement and Test 13, what each reports, what is missing, how to read “+6,833% oxygen,” and how they compare with the university thesis.",
     published: "2026-10-21",
     lede: "Thunderstorm.tech, the seller’s site, reports four tests with very large results, such as carbon monoxide (CO) down 97–98% in two of them and oxygen up 6,833% in one. These are the seller’s numbers: the page does not include full reports, who paid, or complete units, and the one university thesis we cite measured much smaller changes.",
+    answer:
+      "Thunderstorm.tech, the seller’s site, reports four tests with very large results, such as carbon monoxide (CO) down 97–98% in two of them and oxygen up 6,833% in one. These are the seller’s numbers: the page does not include full reports, who paid, or complete units, and the one university thesis we cite measured much smaller changes.",
     blocks: [
       {
         heading: "What the page claims overall",
@@ -1027,6 +1067,8 @@ export const explainers: Explainer[] = [
       "Critics and supporters of the Thunderstorm Generator, side by side and labeled. The Embry-Riddle thesis is the measured anchor; the Skeptoid critique and the inventor’s claims are shown as such.",
     published: "2026-10-15",
     lede: "This is the deep roundup: what the critics say, what the supporters say, and what a university test measured. For the short answer to “is it a scam?”, see our plain verdict page. This page lays out what the critics say, what the supporters say, and what a university test measured. Each part is labeled so you can weigh it yourself.",
+    answer:
+      "Critics and supporters disagree about the Thunderstorm Generator. A 2026 Embry-Riddle master’s thesis measured a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) at idle. For the short answer to “is it a scam?”, see the plain verdict page.",
     blocks: [
       {
         heading: "What “hoax” would mean",
@@ -1104,6 +1146,8 @@ export const explainers: Explainer[] = [
       "Thunderstorm Generator tests in plain English: the university thesis, a UK laboratory report, a 2026 development test in India described without its figures, and seller-reported tests whose full reports we have not read.",
     published: "2026-10-15",
     lede: "Several tests of the Thunderstorm Generator have been published. This page lists each one with who ran it, who paid, and what kind of result it is. The university thesis is shown first. A UK laboratory report we have read comes next, then a 2026 development test in India that we describe without copying its figures. Seller-side tests whose full reports we have not read come last.",
+    answer:
+      "Several tests of the Thunderstorm Generator have been published. This page lists each one with who ran it, who paid, and what kind of result it is. The university thesis is shown first. A UK laboratory report we have read comes next, then a 2026 development test in India that we describe without copying its figures. Seller-side tests whose full reports we have not read come last.",
     blocks: [
       {
         heading: "Measured: the university thesis",
@@ -1230,6 +1274,8 @@ export const explainers: Explainer[] = [
       "Why water is not a fuel in ordinary physics, how electrolysis fits, what water can do inside an engine, and where the inventor’s “water as atomic fuel” claim stands. Labeled; the test did not show it.",
     published: "2026-10-15",
     lede: "Water cannot be burned for energy. That is ordinary physics, and it is where this page starts. It then shows what water can do in an engine, what the inventor claims about “water as an atomic fuel,” and what the test measured.",
+    answer:
+      "Water cannot be burned for energy. That is ordinary physics, and it is where this page starts. It then shows what water can do in an engine, what the inventor claims about “water as an atomic fuel,” and what the test measured.",
     blocks: [
       {
         heading: "The plain answer: water is what is left after hydrogen burns",
@@ -1312,6 +1358,8 @@ export const explainers: Explainer[] = [
       "Who is who: Strike Foundation, Thunderstorm.tech, Plasmoid Power, and Plasmoid X. This site is independent education, sells no kits, and links its Services and Sources pages.",
     published: "2026-10-15",
     lede: "Several names appear around the Thunderstorm Generator: Strike Foundation, Thunderstorm.tech, and Plasmoid Power. This page says who each is, in their own words where possible. It also says plainly how Plasmoid X is different from all of them.",
+    answer:
+      "Plasmoid X is independent education run by Derek Watson. It is not Strike Foundation, Strike Energy, Thunderstorm.tech or Plasmoid Power, and it sells no kits. Strike Foundation holds and publishes Malcolm Bendall’s notes. Thunderstorm.tech is the seller’s site. Plasmoid Power presents itself as the maker of the kit.",
     blocks: [
       {
         heading: "Plasmoid X is independent and sells no kits",
@@ -1386,6 +1434,8 @@ export const explainers: Explainer[] = [
       "A plain checklist for any fuel-saving claim: what was measured, against what baseline, under what conditions, and who ran the test. Uses this site’s own measured and seller numbers as examples.",
     published: "2026-10-21",
     lede: "This page is a short checklist for reading any fuel-saving claim. It matters because a single percentage can hide very different tests, and the same device can show very different numbers depending on who measured it and how.",
+    answer:
+      "A fuel-saving claim is easier to trust when you know what was measured, whether there was a baseline, how many runs and under what conditions, and who ran the test. Fuel economy and a fuel-use rate are not the same number.",
     blocks: [
       {
         heading: "What “fuel economy” means",
@@ -1457,6 +1507,8 @@ export const explainers: Explainer[] = [
       "A plain history of water injection: why engineers spray water into engines, where it has been used, and what it does and does not do. Labeled, with sources.",
     published: "2026-10-21",
     lede: "This page explains water injection, an old and well-documented engine technique. It matters because outside writers and the Embry-Riddle thesis both point to water vapor as one likely reason for the Thunderstorm Generator’s modest measured gains.",
+    answer:
+      "Water injection sprays water into an engine’s intake air or combustion chamber. The water does not burn. It soaks up heat and can reduce knock. Outside writers and the Embry-Riddle thesis both point to water vapor as one likely reason for the Thunderstorm Generator’s modest measured gains.",
     blocks: [
       {
         heading: "What water injection is",
@@ -1532,6 +1584,8 @@ export const explainers: Explainer[] = [
       "Carbon monoxide (CO) in plain English: what it is, why engines make it, why it is dangerous, and how to read the CO numbers on this site.",
     published: "2026-10-21",
     lede: "This page explains carbon monoxide (CO), the one gas where the Embry-Riddle test measured a clear drop. It matters because CO is a real safety hazard, and because CO numbers are easy to misread.",
+    answer:
+      "Carbon monoxide (CO) is a gas with no color and no smell. It forms when fuel burns without enough oxygen. The Embry-Riddle test found about 34% less carbon monoxide in an idle test. That −34% is carbon monoxide only, not a drop in all emissions.",
     blocks: [
       {
         heading: "What carbon monoxide is",
@@ -1602,6 +1656,8 @@ export const explainers: Explainer[] = [
       "Four labeled tiers: what was measured, ordinary engine physics that can already explain those readings, frontier ideas that are untested but not disproven, and the inventor’s claim.",
     published: "2026-12-11",
     lede: "The meters show a real change in some tests. That does not, by itself, say which mechanism did it. This page sorts the possibilities into four labeled tiers.",
+    answer:
+      "The meters show a real change in some tests. That does not, by itself, say which mechanism did it. Ordinary engine physics can already explain some of the readings. Frontier ideas are untested on this device and not disproven. The inventor’s claim that collapsing bubbles form plasmoids stays a labeled claim.",
     blocks: [
       {
         heading: "What was measured",
@@ -1660,6 +1716,8 @@ export const explainers: Explainer[] = [
       "Dilution in plain English: added air raises oxygen and lowers concentrations without fewer pollutants per unit of fuel. You have to correct for dilution.",
     published: "2026-12-11",
     lede: "A high oxygen reading in an exhaust sample can mean air got into the sample. It does not, by itself, mean the engine made a clean exhaust.",
+    answer:
+      "A high oxygen reading in an exhaust sample can mean air got into the sample. It does not, by itself, mean the engine made a clean exhaust.",
     blocks: [
       {
         heading: "What a gas analyzer actually reports",

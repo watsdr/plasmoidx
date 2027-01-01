@@ -3,18 +3,25 @@ import Link from "next/link";
 import { explainers, getExplainer } from "@/lib/explainers";
 import { pageMeta } from "@/lib/seo";
 import NextRead from "@/components/NextRead";
+import PageJsonLd from "@/components/PageJsonLd";
 
 export const metadata: Metadata = pageMeta({
   path: "/explainers/",
-  title: "Plain-English explainers",
+  title: "Explainers: Thunderstorm Generator, plasmoids, and test results",
   description:
-    "Short answers to common questions: what a plasmoid is, plasmoid vs plasma, the Thunderstorm Generator, Bendall’s MSAART, the critics, and whether water can be a fuel — claims, commentary and measurements labeled.",
+    "Short answers to common questions: what a plasmoid is, plasmoid vs plasma, the Thunderstorm Generator, Bendall’s MSAART, the critics, test results, and whether water can be a fuel — claims, commentary and measurements labeled.",
   section: "explainers",
 });
 
 export default function ExplainersIndex() {
   return (
     <div className="mx-auto w-full min-w-0 max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+      <PageJsonLd
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "Explainers", path: "/explainers/" },
+        ]}
+      />
       <header className="max-w-2xl">
         <p className="section-label">Explainers</p>
         <h1 className="fluid-display mt-3 font-semibold text-mist-50">Explainers: quick answers</h1>

@@ -140,15 +140,17 @@ Note: Perf swings with Namecheap TTFB/TLS (~200 ms handshake). Prefer two runs i
 
 ## Suggested next (Derek picks)
 
-1. **Review draft PR #14** (https://github.com/watsdr/plasmoidx/pull/14) — contrast-token tests only. Still draft; not merged, not deployed. Re-check it against `main` now that PR #16 is merged.
-2. **GoatCounter read-only API key** — the weekly traffic summary is paused at Derek’s request until he has the key.
-3. **Request indexing in Search Console** for the two new explainer URLs (Derek) — IndexNow already submitted them on deploy.
-4. **Optional Cloudflare CDN** in front for TLS/TTFB (Derek’s decision).
-5. **`docs/SOCIAL-POSTS.md`** — drafts ready; not posted yet. Facebook stays out for now.
+1. **Review PR #17** (https://github.com/watsdr/plasmoidx/pull/17) — search and AI-summary visibility. Marked ready for review. Not merged, not deployed.
+2. After that PR is merged and deployed: **Google Search Console** — confirm sitemap, request indexing for `/`, `/llms.txt`, and the two Dec 2026 explainers.
+3. **Bing Webmaster Tools** — verify the site if needed, submit `https://plasmoidx.com/sitemap.xml`, request indexing.
+4. **Review draft PR #14** (https://github.com/watsdr/plasmoidx/pull/14) — contrast-token tests only. Still draft; not merged, not deployed.
+5. **GoatCounter read-only API key** — the weekly traffic summary is paused at Derek’s request until he has the key.
 
 ---
 
 ## Session log (append, newest first)
+
+- **2027-01-01** — Search and AI-summary visibility. [PR #17](https://github.com/watsdr/plasmoidx/pull/17), branch `cursor/search-ai-visibility-312a`. Opened as a draft; later marked ready for review. Not merged, not deployed. Live audit: Google, Bing, and DuckDuckGo blocked automated result checks (captcha, bot challenge, or unrelated decoy pages), so rankings were not observed. Live site already had robots.txt, a 37-URL sitemap with lastmod, canonicals, OG/Twitter, and some JSON-LD. `/llms.txt` returned 404. This draft names search and AI crawlers in robots.txt, keeps `/stats/` disallowed, adds per-route sitemap lastmod, adds `/llms.txt` and `/llms-full.txt`, adds TechArticle + BreadcrumbList on explainers, FAQ breadcrumbs, and a short answer-first paragraph on each explainer using only facts already on that page. No measured numbers changed. No UV wavelength added. Derek still needs to merge/deploy if he wants this live, then verify Search Console and Bing Webmaster Tools and request indexing.
 
 - **2026-12-28** — PR #16 merged and deployed live, with Derek’s approval (“Merge and deploy PR #16”). The draft was marked ready, then merged with a merge commit `98279a92253368a3f19e4ebde7d63e8edd150487` (repo style, same as PRs #12 and #13). Deployed from `main` with deploy.yml run 52383994563 (https://github.com/watsdr/plasmoidx/actions/runs/52383994563), conclusion success, finished about 4:00 PM ET. Live: `/` (H1 “Thunderstorm Generator: what was measured, and what is only claimed.”), `/explainers/` (H1 “Explainers: quick answers”), `/explainers/how-could-the-thunderstorm-generator-work/` (H1 “How could the Thunderstorm Generator actually work?”) and `/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/` (H1 “Why 20% oxygen in the exhaust doesn’t mean it’s clean”) all HTTP 200; visible text matches the `98279a9` build apart from the newsletter block. New OG cards for both explainers return 200. No content or claim changes were made in this ship beyond what PR #16 already contained. PR #14 is still an open draft.
 

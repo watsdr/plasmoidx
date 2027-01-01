@@ -60,16 +60,27 @@ export default function StudyPage() {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "LearningResource",
-          name: "Plasmoid X beginner curriculum",
-          url: "https://plasmoidx.com/study/",
-          description:
-            "Lessons 1–6 on Time’s mould, direction = charge, plasmoid EVOs, three device beats, and honest Embry-Riddle numbers.",
-          learningResourceType: "Educational guide",
-          educationalLevel: "Beginner",
-          isAccessibleForFree: true,
-          inLanguage: "en-US",
-          creator: { "@type": "Person", name: "Derek Watson" },
+          "@graph": [
+            {
+              "@type": "LearningResource",
+              name: "Plasmoid X beginner curriculum",
+              url: "https://plasmoidx.com/study/",
+              description:
+                "Lessons 1–6 on Time’s mould, direction = charge, plasmoid EVOs, three device beats, and honest Embry-Riddle numbers.",
+              learningResourceType: "Educational guide",
+              educationalLevel: "Beginner",
+              isAccessibleForFree: true,
+              inLanguage: "en-US",
+              creator: { "@type": "Person", name: "Derek Watson" },
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: "https://plasmoidx.com/" },
+                { "@type": "ListItem", position: 2, name: "Study", item: "https://plasmoidx.com/study/" },
+              ],
+            },
+          ],
         }}
       />
       <StudyIdlePrefetch />

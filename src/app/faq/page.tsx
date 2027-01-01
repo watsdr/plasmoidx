@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { breadcrumbJsonLd, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
 import ScrollyChapter from "@/components/ScrollyChapter";
@@ -20,12 +20,20 @@ export default function FaqPage() {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqItems.map((i) => ({
-            "@type": "Question",
-            name: i.q,
-            acceptedAnswer: { "@type": "Answer", text: i.a },
-          })),
+          "@graph": [
+            {
+              "@type": "FAQPage",
+              mainEntity: faqItems.map((i) => ({
+                "@type": "Question",
+                name: i.q,
+                acceptedAnswer: { "@type": "Answer", text: i.a },
+              })),
+            },
+            breadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "FAQ", path: "/faq/" },
+            ]),
+          ],
         }}
       />
       <header className="max-w-2xl">
