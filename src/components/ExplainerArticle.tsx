@@ -56,12 +56,33 @@ export default function ExplainerArticle({ e }: { e: Explainer }) {
               dateModified: "2027-01-01",
               about: e.question,
               abstract: e.answer,
+              ...(e.person
+                ? {
+                    about: [
+                      e.question,
+                      {
+                        "@type": "Person",
+                        name: e.person.name,
+                        description: e.person.description,
+                      },
+                    ],
+                  }
+                : {}),
             },
             breadcrumbJsonLd([
               { name: "Home", path: "/" },
               { name: "Explainers", path: "/explainers/" },
               { name: e.title, path: `/explainers/${e.slug}/` },
             ]),
+            ...(e.person
+              ? [
+                  {
+                    "@type": "Person",
+                    name: e.person.name,
+                    description: e.person.description,
+                  },
+                ]
+              : []),
           ],
         }}
       />

@@ -21,7 +21,12 @@ This site does not state an ultraviolet (UV) wavelength.
 - [Why 20% oxygen in the exhaust doesn’t mean it’s clean](https://plasmoidx.com/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/)
 - [Thunderstorm.tech test results](https://plasmoidx.com/explainers/thunderstorm-tech-test-results/)
 - [Is the Thunderstorm Generator a scam?](https://plasmoidx.com/explainers/is-the-thunderstorm-generator-a-scam/)
-- [MSAART](https://plasmoidx.com/explainers/msaart/): Molten Sea Ark Atomic Reconstruction Technology.
+- [MSAART explained](https://plasmoidx.com/explainers/msaart/): Molten Sea Ark Atomic Reconstruction Technology.
+- [Plasmoid Unification Model (PUM) explained](https://plasmoidx.com/explainers/plasmoid-unification-model/)
+- [What is a plasmoid?](https://plasmoidx.com/explainers/what-is-a-plasmoid/)
+- [Walker Hall thesis](https://plasmoidx.com/explainers/embry-riddle-thunderstorm-generator-test/)
+- [Element test of the Thunderstorm Generator](https://plasmoidx.com/explainers/element-test-thunderstorm-generator/)
+- [ICAT Thunderstorm Generator test](https://plasmoidx.com/explainers/icat-thunderstorm-generator-test/): described in our own words; no ICAT figures.
 - [Who is Malcolm Bendall?](https://plasmoidx.com/explainers/who-is-malcolm-bendall/)
 - [FAQ](https://plasmoidx.com/faq/)
 - [Sources](https://plasmoidx.com/sources/)

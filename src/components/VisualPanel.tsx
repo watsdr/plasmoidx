@@ -47,6 +47,7 @@ export default function VisualPanel({
           width={width}
           height={height}
           priority={priority}
+          loading={priority ? undefined : "lazy"}
           className="h-full w-full object-cover"
           sizes={
             size === "compact"

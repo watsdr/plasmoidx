@@ -23,6 +23,7 @@ export default function FaqPage() {
           "@graph": [
             {
               "@type": "FAQPage",
+              dateModified: "2027-01-01",
               mainEntity: faqItems.map((i) => ({
                 "@type": "Question",
                 name: i.q,
@@ -145,6 +146,9 @@ export default function FaqPage() {
         </Link>
         <Link href="/updates/" className="btn-ghost">
           Updates
+        </Link>
+        <Link href="/explainers/" className="btn-ghost">
+          Read the explainers
         </Link>
       </div>
     </div>

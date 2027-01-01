@@ -112,7 +112,12 @@ export default function StudyPage() {
             </li>
             <li>
               <Link href="/explainers/embry-riddle-thunderstorm-generator-test/" className="link-aurora inline-flex min-h-11 items-center">
-                What the Embry-Riddle test measured
+                Walker Hall thesis: what the Embry-Riddle test measured
+              </Link>
+            </li>
+            <li>
+              <Link href="/explainers/plasmoid-unification-model/" className="link-aurora inline-flex min-h-11 items-center">
+                Plasmoid Unification Model (PUM) explained
               </Link>
             </li>
           </ul>
