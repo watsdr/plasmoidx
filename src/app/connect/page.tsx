@@ -4,6 +4,7 @@ import Link from "next/link";
 import { InstallFlowVisual } from "@/components/visuals/SiteVisuals";
 import ContactForm from "@/components/ContactForm";
 import { externalLinks } from "@/lib/content";
+import PageJsonLd from "@/components/PageJsonLd";
 
 export const metadata: Metadata = {
   ...pageMeta({
@@ -17,6 +18,12 @@ export const metadata: Metadata = {
 export default function ConnectPage() {
   return (
     <div className="mx-auto w-full min-w-0 max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+      <PageJsonLd
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "Connect", path: "/connect/" },
+        ]}
+      />
       <header className="max-w-2xl">
         <p className="section-label">Connect</p>
         <h1 className="fluid-display mt-3 font-semibold text-mist-50">

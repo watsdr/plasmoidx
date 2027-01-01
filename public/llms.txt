@@ -1,0 +1,33 @@
+# Plasmoid X
+
+> Independent education site: Malcolm Bendall’s Thunderstorm Generator explained in plain English. Measured results first. Inventor claims labeled. Not Strike Foundation, Strike Energy, Thunderstorm.tech, Plasmoid Power, or a licensee.
+
+Plasmoid X is run by Derek Watson. Slogan: New energy, explained simply.
+
+The site leads with an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026). Under the conditions tested, that thesis found a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) in an idle test. Carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly. A one-vehicle road test was about 8.7% better fuel economy. The manufacturer, Plasmoid Power, supplied the road-test hardware. Large inventor figures, often 90% or more, stay labeled claims.
+
+This site does not state an ultraviolet (UV) wavelength.
+
+## Key pages
+
+- [Home](https://plasmoidx.com/): What was measured versus what is only claimed.
+- [Device](https://plasmoidx.com/device/): The Thunderstorm Generator in three parts — ionizer, bubbler, resonator.
+- [Study](https://plasmoidx.com/study/): Beginner lessons and labs.
+- [Explainers](https://plasmoidx.com/explainers/): One question per page.
+- [Thunderstorm Generator explained](https://plasmoidx.com/explainers/thunderstorm-generator/)
+- [Does the Thunderstorm Generator work?](https://plasmoidx.com/explainers/does-the-thunderstorm-generator-work/)
+- [Embry-Riddle test](https://plasmoidx.com/explainers/embry-riddle-thunderstorm-generator-test/)
+- [How could the Thunderstorm Generator actually work?](https://plasmoidx.com/explainers/how-could-the-thunderstorm-generator-work/)
+- [Why 20% oxygen in the exhaust doesn’t mean it’s clean](https://plasmoidx.com/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/)
+- [Thunderstorm.tech test results](https://plasmoidx.com/explainers/thunderstorm-tech-test-results/)
+- [Is the Thunderstorm Generator a scam?](https://plasmoidx.com/explainers/is-the-thunderstorm-generator-a-scam/)
+- [MSAART](https://plasmoidx.com/explainers/msaart/): Molten Sea Ark Atomic Reconstruction Technology.
+- [Who is Malcolm Bendall?](https://plasmoidx.com/explainers/who-is-malcolm-bendall/)
+- [FAQ](https://plasmoidx.com/faq/)
+- [Sources](https://plasmoidx.com/sources/)
+- [Glossary](https://plasmoidx.com/glossary/)
+
+## Optional
+
+- [Full page list](https://plasmoidx.com/llms-full.txt)
+- [Sitemap](https://plasmoidx.com/sitemap.xml)

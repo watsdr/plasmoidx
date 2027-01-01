@@ -3,7 +3,7 @@ import JsonLd from "@/components/JsonLd";
 import NextRead from "@/components/NextRead";
 import NewsletterSignup from "@/components/NewsletterSignup";
 import { explainers, type Explainer } from "@/lib/explainers";
-import { absUrl } from "@/lib/seo";
+import { absUrl, breadcrumbJsonLd } from "@/lib/seo";
 import MeasuredVsClaimed from "@/components/interactive/MeasuredVsClaimed";
 import FuelEstimator from "@/components/interactive/FuelEstimator";
 import EvidenceTimeline from "@/components/EvidenceTimeline";
@@ -41,17 +41,28 @@ export default function ExplainerArticle({ e }: { e: Explainer }) {
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "Article",
-          headline: e.title,
-          description: e.description,
-          url,
-          mainEntityOfPage: url,
-          image: absUrl(`/og/explainers/${e.slug}.png`),
-          inLanguage: "en-US",
-          author: { "@type": "Person", name: "Derek Watson" },
-          publisher: { "@type": "Organization", name: "Plasmoid X", url: absUrl("/") },
-          datePublished: e.published ?? "2026-10-10",
-          about: e.question,
+          "@graph": [
+            {
+              "@type": "TechArticle",
+              headline: e.title,
+              description: e.description,
+              url,
+              mainEntityOfPage: url,
+              image: absUrl(`/og/explainers/${e.slug}.png`),
+              inLanguage: "en-US",
+              author: { "@type": "Person", name: "Derek Watson" },
+              publisher: { "@type": "Organization", name: "Plasmoid X", url: absUrl("/") },
+              datePublished: e.published ?? "2026-10-10",
+              dateModified: "2027-01-01",
+              about: e.question,
+              abstract: e.answer,
+            },
+            breadcrumbJsonLd([
+              { name: "Home", path: "/" },
+              { name: "Explainers", path: "/explainers/" },
+              { name: e.title, path: `/explainers/${e.slug}/` },
+            ]),
+          ],
         }}
       />
       <header className="max-w-2xl">
@@ -61,7 +72,10 @@ export default function ExplainerArticle({ e }: { e: Explainer }) {
           </Link>
         </p>
         <h1 className="fluid-display mt-3 font-semibold text-mist-50">{e.title}</h1>
-        <p className="measure mt-5 text-lg leading-relaxed text-mist-200">{e.lede}</p>
+        <p className="measure mt-5 text-lg leading-relaxed text-mist-200">{e.answer}</p>
+        {e.lede !== e.answer ? (
+          <p className="measure mt-4 text-base leading-relaxed text-mist-300">{e.lede}</p>
+        ) : null}
       </header>
 
       <div className="mt-12 max-w-5xl space-y-10 border-t border-ink-600/40 pt-10">

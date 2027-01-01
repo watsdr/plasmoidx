@@ -50,6 +50,8 @@ const deviceJsonLd = {
       author: { "@type": "Person", name: "Derek Watson" },
       publisher: { "@id": `${SITE_URL}/#org` },
       isPartOf: { "@id": `${SITE_URL}/#website` },
+      datePublished: "2026-10-10",
+      dateModified: "2027-01-01",
     },
     {
       "@type": "BreadcrumbList",

@@ -19,6 +19,19 @@ export function absUrl(path: string): string {
   return `${SITE_URL}${p}`;
 }
 
+/** BreadcrumbList JSON-LD. Paths use a trailing slash, matching the static export. */
+export function breadcrumbJsonLd(items: { name: string; path: string }[]) {
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      item: absUrl(item.path),
+    })),
+  };
+}
+
 type PageMetaInput = {
   /** Route with trailing slash, e.g. "/study/" */
   path: string;

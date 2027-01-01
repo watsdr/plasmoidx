@@ -16,7 +16,7 @@ Repo: https://github.com/watsdr/plasmoidx (branch `main`)
 - After every ship/session end: update `HANDOFF.md` before handing back (Derek-required hygiene).
 
 ## Current task
-PR #16 (reading flow, wording, and the two research explainers) was merged into `main` as `98279a9` and deployed live on 2026-12-28 with Derek’s approval. Next open item: draft PR #14 (contrast-token tests) is still unmerged; do not merge or deploy anything without Derek’s approval. Do not invent measured results.
+A draft PR for search and AI-summary visibility is open on `cursor/search-ai-visibility-312a`. It is not merged and not deployed. Do not merge or deploy without Derek’s approval. Do not invent measured results. After a future deploy, Derek still needs Search Console and Bing Webmaster Tools checks. Draft PR #14 (contrast-token tests) is still unmerged.
 
 ## When finished
 - **Required:** update `HANDOFF.md` (session log + what’s live + suggested next) before stopping or handing back.

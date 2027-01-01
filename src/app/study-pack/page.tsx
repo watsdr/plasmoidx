@@ -4,6 +4,7 @@ import Link from "next/link";
 import PrintButton from "@/components/PrintButton";
 import ScrollyChapter from "@/components/ScrollyChapter";
 import { deviceBeats, msaartExpansion, siteSlogan } from "@/lib/content";
+import PageJsonLd from "@/components/PageJsonLd";
 
 export const metadata: Metadata = {
   ...pageMeta({
@@ -31,6 +32,12 @@ const glossaryMini = [
 export default function StudyPackPage() {
   return (
     <div className="study-pack mx-auto w-full min-w-0 max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
+      <PageJsonLd
+        crumbs={[
+          { name: "Home", path: "/" },
+          { name: "Study pack", path: "/study-pack/" },
+        ]}
+      />
       <div className="no-print mb-8 flex flex-wrap items-center gap-3">
         <PrintButton />
         <Link href="/study/" className="btn-ghost">
