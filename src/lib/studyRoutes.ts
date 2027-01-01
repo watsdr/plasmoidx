@@ -18,9 +18,33 @@ export const STUDY_ROUTES: StudyRoute[] = [
   },
   {
     href: "/explainers/embry-riddle-thunderstorm-generator-test/",
-    title: "What the Embry-Riddle test actually measured",
+    title: "Walker Hall thesis: what the Embry-Riddle test measured",
     hint: "Explainer",
-    keywords: "embry riddle thesis meter results test",
+    keywords: "embry riddle walker hall thesis meter results test",
+  },
+  {
+    href: "/explainers/msaart/",
+    title: "MSAART explained",
+    hint: "Explainer",
+    keywords: "msaart molten sea ark atomic reconstruction",
+  },
+  {
+    href: "/explainers/plasmoid-unification-model/",
+    title: "Plasmoid Unification Model (PUM) explained",
+    hint: "Explainer",
+    keywords: "pum plasmoid unification model bendall",
+  },
+  {
+    href: "/explainers/element-test-thunderstorm-generator/",
+    title: "Element test of the Thunderstorm Generator",
+    hint: "Explainer",
+    keywords: "element dartford laboratory test",
+  },
+  {
+    href: "/explainers/icat-thunderstorm-generator-test/",
+    title: "ICAT Thunderstorm Generator test, explained",
+    hint: "Explainer",
+    keywords: "icat manesar development test",
   },
   {
     href: "/explainers/how-could-the-thunderstorm-generator-work/",
@@ -66,13 +90,13 @@ export const STUDY_ROUTES: StudyRoute[] = [
   },
   {
     href: "/explainers/protium-hydrogen-path/",
-    title: "What is protium? The hydrogen path in plain English",
+    title: "Protium and Bendall: the hydrogen path in plain English",
     hint: "Explainer",
     keywords: "protium hydrogen water fuel",
   },
   {
     href: "/explainers/518400-number-lock/",
-    title: "Why 518,400? The number locks explained",
+    title: "Bendall 518,400: the number locks explained",
     hint: "Explainer",
     keywords: "518400 518,400 number lock times mould 51.84",
   },

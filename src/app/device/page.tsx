@@ -380,7 +380,7 @@ export default function DevicePage() {
           </li>
           <li>
             <Link href="/explainers/embry-riddle-thunderstorm-generator-test/" className="link-aurora">
-              What the Embry-Riddle test actually measured
+              Walker Hall thesis: what the Embry-Riddle test measured
             </Link>
           </li>
         </ul>

@@ -9,7 +9,7 @@ export const metadata: Metadata = pageMeta({
   path: "/explainers/",
   title: "Explainers: Thunderstorm Generator, plasmoids, and test results",
   description:
-    "Short answers to common questions: what a plasmoid is, plasmoid vs plasma, the Thunderstorm Generator, Bendall’s MSAART, the critics, test results, and whether water can be a fuel — claims, commentary and measurements labeled.",
+    "Short answers to common questions: what a plasmoid is, the Plasmoid Unification Model, MSAART, the Thunderstorm Generator, Walker Hall’s thesis, Element and ICAT tests, and whether water can be a fuel — claims, commentary and measurements labeled.",
   section: "explainers",
 });
 

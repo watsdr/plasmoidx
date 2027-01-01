@@ -16,7 +16,7 @@ Repo: https://github.com/watsdr/plasmoidx (branch `main`)
 - After every ship/session end: update `HANDOFF.md` before handing back (Derek-required hygiene).
 
 ## Current task
-PR #17 for search and AI-summary visibility is open on `cursor/search-ai-visibility-312a` and marked ready for review. It is not merged and not deployed. Do not merge or deploy without Derek’s approval. Do not invent measured results. After a future deploy, Derek still needs Search Console and Bing Webmaster Tools checks. Draft PR #14 (contrast-token tests) is still unmerged.
+Round 2 search visibility is a draft PR on `cursor/search-visibility-round2-a839`. It is not merged and not deployed. Do not merge or deploy without Derek’s approval. Do not invent measured results. ICAT stays described in our own words, with no figures. After a future deploy, Derek still needs Search Console and Bing Webmaster Tools checks. Draft PR #14 (contrast-token tests) is still unmerged.
 
 ## When finished
 - **Required:** update `HANDOFF.md` (session log + what’s live + suggested next) before stopping or handing back.

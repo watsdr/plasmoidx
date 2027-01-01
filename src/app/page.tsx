@@ -106,6 +106,8 @@ const commonQuestions = [
   { href: "/explainers/is-the-thunderstorm-generator-a-scam/", label: "Is it a scam?" },
   { href: "/explainers/embry-riddle-thunderstorm-generator-test/", label: "What did the Embry-Riddle test measure?" },
   { href: "/explainers/who-is-malcolm-bendall/", label: "Who is Malcolm Bendall?" },
+  { href: "/explainers/what-is-a-plasmoid/", label: "What is a plasmoid?" },
+  { href: "/explainers/plasmoid-unification-model/", label: "What is the Plasmoid Unification Model?" },
   { href: "/explainers/can-water-be-a-fuel/", label: "Can water be a fuel?" },
 ] as const;
 

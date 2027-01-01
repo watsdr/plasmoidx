@@ -13,7 +13,7 @@ export const glossaryTerms: GlossaryTerm[] = [
     abbr: "PUM",
     title: "Plasmoid Unification Model",
     body: "A picture of how plasmoids, atoms, and the number locks fit together. Drawn from Bendall’s notes; this site is an independent reading, not an official Strike channel.",
-    href: "/study/#moe",
+    href: "/explainers/plasmoid-unification-model/",
   },
   {
     abbr: "MSAART",

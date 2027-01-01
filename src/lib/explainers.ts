@@ -28,6 +28,8 @@ export type Explainer = {
   faq?: { q: string; a: string }[];
   interactives?: { after: number; kind: "measured-vs-claimed" | "fuel-estimator" | "evidence-timeline" }[];
   related: { href: string; label: string }[];
+  /** Optional Person JSON-LD. Only facts already on this site. */
+  person?: { name: string; description: string };
 };
 
 const meterLine =
@@ -39,18 +41,28 @@ export const explainers: Explainer[] = [
     title: "What is a plasmoid?",
     question: "What is a plasmoid, in plain English?",
     description:
-      "A plasmoid explained simply: a self-built, donut-shaped bit of plasma. How it forms in Bendall’s model, what EVO (Exotic Vacuum Occurrence) means, and what is measured vs claimed.",
+      "What is a plasmoid? Plasma is charged gas. A plasmoid is a bounded piece of it. Laboratory plasmoids and Malcolm Bendall’s usage are not the same setup.",
     published: "2026-10-10",
     lede: "A plasmoid is a small, self-built, donut-shaped plasma that holds its own shape. In Malcolm Bendall’s study material it is also called an EVO (Exotic Vacuum Occurrence). It matters because the whole Thunderstorm Generator story is built around it.",
     answer:
-      "A plasmoid is a small, self-built, donut-shaped plasma that holds its own shape. In Malcolm Bendall’s study material it is also called an EVO (Exotic Vacuum Occurrence). It matters because the whole Thunderstorm Generator story is built around it.",
+      "A plasmoid is a small, self-built, donut-shaped plasma that holds its own shape. In Malcolm Bendall’s study material it is also called an EVO (Exotic Vacuum Occurrence). Laboratory plasmoids and Bendall’s usage are not the same setup.",
     blocks: [
       {
         heading: "The short answer",
         kind: "plain",
         body: [
+          "Plasma is gas that carries electric charge. A plasmoid is a bounded piece of that plasma.",
           "Think of a smoke ring that holds itself together. A plasmoid is a donut-shaped (toroidal) plasma held in its own magnetic bottle.",
           "Strike Foundation material calls it an Exotic Vacuum Occurrence (EVO). On this site, plasmoid and EVO mean the same thing."
+        ],
+      },
+      {
+        heading: "Laboratory plasmoids and this hardware",
+        kind: "ordinary",
+        body: [
+          "In laboratory plasma work, a plasmoid made the Bostick way needs a plasma gun firing into a magnetic field in low-pressure gas.",
+          "The documented Thunderstorm Generator builds run at atmospheric pressure, with no plasma gun and no applied magnetic field of that kind.",
+          "Those laboratory conditions are not the same setup as the retrofit hardware. No test cited on this site measured plasmoids inside a running Thunderstorm Generator.",
         ],
       },
       {
@@ -72,6 +84,7 @@ export const explainers: Explainer[] = [
     ],
     related: [
       { href: "/explainers/what-is-an-evo/", label: "What is an EVO?" },
+      { href: "/explainers/plasmoid-unification-model/", label: "Plasmoid Unification Model (PUM) explained" },
       { href: "/study/#plasmoid", label: "Study: Plasmoid (EVO) lab" },
       { href: "/explainers/plasmoid-vs-plasma/", label: "Plasmoid vs plasma" },
       { href: "/glossary/", label: "Glossary" },
@@ -161,13 +174,13 @@ export const explainers: Explainer[] = [
       { href: "/study/#honest-numbers", label: "Study: Honest numbers" },
       { href: "/services/", label: "Install by inquiry" },
       { href: "/explainers/who-is-malcolm-bendall/", label: "Who is Malcolm Bendall?" },
-      { href: "/explainers/strike-foundation-and-thunderstorm-tech/", label: "Strike Foundation, Thunderstorm.tech and this site" },
+      { href: "/explainers/strike-foundation-and-thunderstorm-tech/", label: "Strike Foundation, Plasmoid Power and this site" },
     ],
   },
   {
     slug: "msaart",
-    title: "Bendall MSAART explained simply",
-    question: "What is Bendall’s MSAART?",
+    title: "MSAART explained",
+    question: "What is MSAART?",
     description:
       "MSAART (Molten Sea Ark Atomic Reconstruction Technology) explained in plain English: what the name means, how it links to plasmoids, and what is model vs measured.",
     published: "2026-10-10",
@@ -201,7 +214,8 @@ export const explainers: Explainer[] = [
       },
     ],
     related: [
-      { href: "/explainers/518400-number-lock/", label: "Why 518,400?" },
+      { href: "/explainers/plasmoid-unification-model/", label: "Plasmoid Unification Model (PUM) explained" },
+      { href: "/explainers/518400-number-lock/", label: "Bendall 518,400" },
       { href: "/study/#curriculum", label: "Study: Lessons 1–6" },
       { href: "/study/#locks", label: "Study: Number locks" },
       { href: "/sources/", label: "Sources & method" },
@@ -211,12 +225,12 @@ export const explainers: Explainer[] = [
   {
     slug: "embry-riddle-thunderstorm-generator-test",
     interactives: [{ after: 0, kind: "measured-vs-claimed" }],
-    title: "What the Embry-Riddle test actually measured",
-    question: "What did the Embry-Riddle Thunderstorm Generator test find?",
+    title: "Walker Hall thesis: what the Embry-Riddle test measured",
+    question: "What did Walker Hall’s Embry-Riddle Thunderstorm Generator thesis find?",
     description:
-      "The Embry-Riddle thesis on the Thunderstorm Generator in plain English: a 9.67% lower fuel-use rate on a small generator, about 34% less carbon monoxide at idle, and what that does not prove.",
+      "Walker Hall’s Embry-Riddle thesis on the Thunderstorm Generator in plain English: a 9.67% lower fuel-use rate on a small generator, about 34% less carbon monoxide at idle, and what that does not prove.",
     published: "2026-10-10",
-    lede: "An Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering) tested Thunderstorm Generator retrofit hardware. The manufacturer, Plasmoid Power, supplied the hardware for the road test. Here is what it found, in plain numbers, and where its reach stops.",
+    lede: "Walker Hall wrote an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) that tested Thunderstorm Generator retrofit hardware. The manufacturer, Plasmoid Power, supplied the hardware for the road test. Here is what it found, in plain numbers, and where its reach stops.",
     answer:
       "The Embry-Riddle test found a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) in an idle test, while carbon dioxide (CO₂), oxygen and hydrocarbons did not change significantly. The one-vehicle road test was about 8.7% better fuel economy. Those figures are under the conditions tested. They do not prove the larger inventor claims.",
     blocks: [
@@ -258,6 +272,8 @@ export const explainers: Explainer[] = [
       { href: "/explainers/does-the-thunderstorm-generator-work/", label: "Does the Thunderstorm Generator work?" },
       { href: "/sources/", label: "Sources & method" },
       { href: "/explainers/other-thunderstorm-generator-tests/", label: "Other Thunderstorm Generator tests" },
+      { href: "/explainers/element-test-thunderstorm-generator/", label: "Element test of the Thunderstorm Generator" },
+      { href: "/explainers/icat-thunderstorm-generator-test/", label: "ICAT Thunderstorm Generator test" },
     ],
   },
   {
@@ -488,8 +504,8 @@ export const explainers: Explainer[] = [
   },
   {
     slug: "protium-hydrogen-path",
-    title: "What is protium? The hydrogen path in plain English",
-    question: "What is protium and why does it matter here?",
+    title: "Protium and Bendall: the hydrogen path in plain English",
+    question: "What is protium, and how does Bendall use the word?",
     description:
       "Protium is the common form of hydrogen (one proton). How Bendall’s study path runs from water to protium, and why water-as-fuel stays a labeled claim.",
     published: "2026-10-10",
@@ -530,8 +546,8 @@ export const explainers: Explainer[] = [
   },
   {
     slug: "518400-number-lock",
-    title: "Why 518,400? The number locks explained",
-    question: "What does 518,400 mean in Bendall’s work?",
+    title: "Bendall 518,400: the number locks explained",
+    question: "What does Bendall 518,400 mean?",
     description:
       "Why 518,400 shows up in Malcolm Bendall’s material: how it is built, the 51.84° angle, and why this site treats the number locks as model, not proof.",
     published: "2026-10-10",
@@ -567,7 +583,8 @@ export const explainers: Explainer[] = [
     related: [
       { href: "/study/#locks", label: "Study: Build 518,400 lab" },
       { href: "/study/#moe", label: "Study: MOE lattice" },
-      { href: "/explainers/msaart/", label: "Bendall MSAART explained" },
+      { href: "/explainers/msaart/", label: "MSAART explained" },
+      { href: "/explainers/plasmoid-unification-model/", label: "Plasmoid Unification Model (PUM) explained" },
     ],
   },
   {
@@ -639,11 +656,17 @@ export const explainers: Explainer[] = [
     related: [
       { href: "/explainers/is-the-thunderstorm-generator-a-scam/", label: "Is the Thunderstorm Generator a scam?" },
       { href: "/explainers/thunderstorm-generator-critics/", label: "Critics and supporters, side by side" },
-      { href: "/explainers/strike-foundation-and-thunderstorm-tech/", label: "Strike Foundation, Thunderstorm.tech and this site" },
-      { href: "/explainers/msaart/", label: "Bendall MSAART explained" },
+      { href: "/explainers/strike-foundation-and-thunderstorm-tech/", label: "Strike Foundation, Plasmoid Power and this site" },
+      { href: "/explainers/msaart/", label: "MSAART explained" },
+      { href: "/explainers/plasmoid-unification-model/", label: "Plasmoid Unification Model (PUM) explained" },
       { href: "/sources/", label: "Sources" },
       { href: "/explainers/joe-rogan-randall-carlson-malcolm-bendall/", label: "Joe Rogan, Randall Carlson and Malcolm Bendall: what was said" },
     ],
+    person: {
+      name: "Malcolm Bendall",
+      description:
+        "Australian inventor and geochemist. His name is attached to the Thunderstorm Generator and to study material called MSAART (Molten Sea Ark Atomic Reconstruction Technology).",
+    },
   },
   {
     slug: "is-the-thunderstorm-generator-a-scam",
@@ -1264,6 +1287,8 @@ export const explainers: Explainer[] = [
       { href: "/explainers/does-the-thunderstorm-generator-work/", label: "Does the Thunderstorm Generator work?" },
       { href: "/sources/", label: "Sources" },
       { href: "/explainers/thunderstorm-tech-test-results/", label: "Thunderstorm.tech test results, explained" },
+      { href: "/explainers/element-test-thunderstorm-generator/", label: "Element test of the Thunderstorm Generator" },
+      { href: "/explainers/icat-thunderstorm-generator-test/", label: "ICAT Thunderstorm Generator test" },
     ],
   },
   {
@@ -1352,10 +1377,10 @@ export const explainers: Explainer[] = [
   },
   {
     slug: "strike-foundation-and-thunderstorm-tech",
-    title: "Strike Foundation, Thunderstorm.tech and this site",
-    question: "What is Strike Foundation, what is Thunderstorm.tech, and how is Plasmoid X different?",
+    title: "Strike Foundation, Plasmoid Power and this site",
+    question: "What is Strike Foundation, what is Plasmoid Power, and how is Plasmoid X different?",
     description:
-      "Who is who: Strike Foundation, Thunderstorm.tech, Plasmoid Power, and Plasmoid X. This site is independent education, sells no kits, and links its Services and Sources pages.",
+      "Who is who: Strike Foundation, Plasmoid Power, Thunderstorm.tech, and Plasmoid X. This site is independent education, sells no kits, and links its Services and Sources pages.",
     published: "2026-10-15",
     lede: "Several names appear around the Thunderstorm Generator: Strike Foundation, Thunderstorm.tech, and Plasmoid Power. This page says who each is, in their own words where possible. It also says plainly how Plasmoid X is different from all of them.",
     answer:
@@ -1758,6 +1783,146 @@ export const explainers: Explainer[] = [
       { href: "/explainers/how-could-the-thunderstorm-generator-work/", label: "How could the Thunderstorm Generator actually work?" },
       { href: "/explainers/other-thunderstorm-generator-tests/", label: "Other Thunderstorm Generator tests" },
       { href: "/explainers/what-is-carbon-monoxide/", label: "What is carbon monoxide?" },
+    ],
+  },
+  {
+    slug: "plasmoid-unification-model",
+    title: "Plasmoid Unification Model (PUM) explained",
+    question: "What is the Plasmoid Unification Model?",
+    description:
+      "The Plasmoid Unification Model (PUM) in plain English: Bendall’s picture of plasmoids, atoms, and number locks. Taught as study material, not as settled mainstream science.",
+    published: "2027-01-01",
+    lede: "The Plasmoid Unification Model (PUM) is Malcolm Bendall’s picture of how plasmoids, atoms, and the number locks fit together. This site teaches it as study material drawn from his notes, not as settled mainstream science.",
+    answer:
+      "The Plasmoid Unification Model (PUM) is Malcolm Bendall’s picture of how plasmoids, atoms, and the number locks fit together. This site teaches it as study material drawn from his notes, not as settled mainstream science.",
+    blocks: [
+      {
+        heading: "What the name covers",
+        kind: "plain",
+        body: [
+          "The Plasmoid Unification Model, or PUM, is a picture of how plasmoids, atoms, and the number locks fit together.",
+          "It is drawn from Malcolm Bendall’s notes. This site is an independent reading, not an official Strike Foundation channel.",
+          "Octaves of the vortex keys become rungs on the Model of the Elements (MOE) lattice inside the Plasmoid Unification Model (PUM).",
+          "Tables and calculator ideas that sit with the PUM are inventor bookkeeping inside the locks, not a mainstream physics tool.",
+        ],
+      },
+      {
+        heading: "How the model uses plasmoids",
+        kind: "claim",
+        body: [
+          "In the Plasmoid Unification Model (PUM), plasmoids — also called EVOs — are born when bubbles collapse in water and are treated as the building blocks behind atoms and the device’s claimed energy path.",
+          "That larger role is the inventor model. This site teaches it as a coherent study picture, not as settled mainstream science.",
+        ],
+      },
+      {
+        heading: "What has been measured",
+        kind: "measured",
+        body: [
+          meterLine,
+          "The meter tested retrofit hardware, not the theory. It does not prove the Plasmoid Unification Model.",
+        ],
+      },
+    ],
+    related: [
+      { href: "/explainers/msaart/", label: "MSAART explained" },
+      { href: "/explainers/what-is-a-plasmoid/", label: "What is a plasmoid?" },
+      { href: "/explainers/518400-number-lock/", label: "Bendall 518,400" },
+      { href: "/study/#moe", label: "Study: MOE lattice" },
+      { href: "/explainers/who-is-malcolm-bendall/", label: "Who is Malcolm Bendall?" },
+      { href: "/glossary/", label: "Glossary" },
+    ],
+  },
+  {
+    slug: "element-test-thunderstorm-generator",
+    title: "Element test of the Thunderstorm Generator",
+    question: "What did the Element test of the Thunderstorm Generator measure?",
+    description:
+      "The Element Materials Technology test of a Thunderstorm Generator: zero load, concentrations only, oxygen 10.4% versus 0.15%, and carbon monoxide still about 94% lower after dilution correction.",
+    published: "2027-01-01",
+    lede: "Element Materials Technology tested a Honda 5500CL generator at zero load. Land Logical Ltd of Dartford commissioned the test. Oxygen was 10.4% with the device and 0.15% without it, which shows air mixed into the sample. Carbon monoxide (CO) is still about 94% lower after that dilution is corrected. Nitrogen oxides (NOx) were not lower.",
+    answer:
+      "Element Materials Technology tested a Honda 5500CL generator at zero load. Land Logical Ltd of Dartford commissioned the test. Oxygen was 10.4% with the device and 0.15% without it, which shows air mixed into the sample. Carbon monoxide (CO) is still about 94% lower after that dilution is corrected. Nitrogen oxides (NOx) were not lower.",
+    blocks: [
+      {
+        heading: "Who ran it, and under what conditions",
+        kind: "lab",
+        body: [
+          "Element Materials Technology tested a Honda 5500CL generator at zero load. Land Logical Ltd of Dartford commissioned the test. The laboratory measured concentrations only, with no exhaust flow and no fuel flow.",
+          "Oxygen was 10.4% with the device and 0.15% without it, which shows air mixed into the sample. Carbon monoxide (CO) is still about 94% lower after that dilution is corrected. Nitrogen oxides (NOx) were not lower.",
+        ],
+      },
+      {
+        heading: "How to read a concentration",
+        kind: "ordinary",
+        body: [
+          "A gas analyzer reports concentration: how much of a sample is each gas. Added air raises oxygen and lowers the concentration of other gases even when the engine made the same amount of them.",
+          "You correct for dilution before you compare tests. You also need the exhaust flow, or a count of carbon in versus carbon out, before a lower concentration means fewer pollutants per unit of fuel.",
+        ],
+      },
+      {
+        heading: "What this test does not settle",
+        kind: "plain",
+        body: [
+          "This is a laboratory report we have read, paid for on the seller’s side. It is not the university thesis.",
+          "The Embry-Riddle test — an Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) — found a 9.67% lower fuel-use rate on a small generator and about 34% less carbon monoxide (CO) in an idle test. Those university figures stay the measured lead on this site.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "Strike Foundation — test reports (Element 2024)", href: "https://www.strikefoundation.earth/test-reports" },
+      { label: "Hall, W. (2026), Embry-Riddle Aeronautical University master’s thesis (measured)", href: "https://commons.erau.edu/edt/964/" },
+    ],
+    related: [
+      { href: "/explainers/why-oxygen-in-the-exhaust-doesnt-mean-its-clean/", label: "Why 20% oxygen in the exhaust doesn’t mean it’s clean" },
+      { href: "/explainers/other-thunderstorm-generator-tests/", label: "Other Thunderstorm Generator tests" },
+      { href: "/explainers/icat-thunderstorm-generator-test/", label: "ICAT Thunderstorm Generator test" },
+      { href: "/explainers/embry-riddle-thunderstorm-generator-test/", label: "Walker Hall thesis" },
+    ],
+  },
+  {
+    slug: "icat-thunderstorm-generator-test",
+    title: "ICAT Thunderstorm Generator test, explained",
+    question: "What was the ICAT Thunderstorm Generator test?",
+    description:
+      "The 2026 ICAT development test of a Thunderstorm Generator, described in our own words. No figures, tables, or quotations from the ICAT report. Link to the Strike Foundation test-reports page.",
+    published: "2027-01-01",
+    lede: "On 17 and 18 April 2026, ICAT, a testing laboratory in Manesar, India, ran a development test of a Thunderstorm Generator on a gasoline generator. Rockpecker Private Limited paid for the test. In our own words: the report describes lower fuel use and lower carbon monoxide (CO) and hydrocarbons (HC), with higher nitrogen oxides (NOx). It is a development test, not a certification.",
+    answer:
+      "On 17 and 18 April 2026, ICAT, a testing laboratory in Manesar, India, ran a development test of a Thunderstorm Generator on a gasoline generator. Rockpecker Private Limited paid for the test. In our own words: the report describes lower fuel use and lower carbon monoxide (CO) and hydrocarbons (HC), with higher nitrogen oxides (NOx). It is a development test, not a certification.",
+    blocks: [
+      {
+        heading: "What we can say in our own words",
+        kind: "plain",
+        body: [
+          "On 17 and 18 April 2026, ICAT, a testing laboratory in Manesar, India, ran a development test of a Thunderstorm Generator on a gasoline generator. Rockpecker Private Limited paid for the test.",
+          "In our own words: the report describes lower fuel use and lower carbon monoxide (CO) and hydrocarbons (HC), with higher nitrogen oxides (NOx). It is a development test, not a certification. We are not copying tables, quotations, or figures from that report. Read it on the Strike Foundation test-reports page.",
+        ],
+      },
+      {
+        heading: "How to read a rich-engine result",
+        kind: "ordinary",
+        body: [
+          "Higher nitrogen oxides, with lower carbon monoxide, is the ordinary signature of a rich mixture being leaned out. We are not reprinting that report’s figures.",
+        ],
+      },
+      {
+        heading: "Where this sits beside the university test",
+        kind: "measured",
+        body: [
+          meterLine,
+          "The university thesis remains the measured lead on this site. The ICAT report is a separate development test, described here without its figures.",
+        ],
+      },
+    ],
+    sources: [
+      { label: "Strike Foundation — test reports (ICAT 2026)", href: "https://www.strikefoundation.earth/test-reports" },
+      { label: "Hall, W. (2026), Embry-Riddle Aeronautical University master’s thesis (measured)", href: "https://commons.erau.edu/edt/964/" },
+    ],
+    related: [
+      { href: "/explainers/other-thunderstorm-generator-tests/", label: "Other Thunderstorm Generator tests" },
+      { href: "/explainers/element-test-thunderstorm-generator/", label: "Element test of the Thunderstorm Generator" },
+      { href: "/explainers/how-could-the-thunderstorm-generator-work/", label: "How could the Thunderstorm Generator actually work?" },
+      { href: "/explainers/embry-riddle-thunderstorm-generator-test/", label: "Walker Hall thesis" },
     ],
   },
 ];

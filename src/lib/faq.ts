@@ -18,6 +18,11 @@ export const faqItems: FaqItem[] = [
     a: "Molten Sea Ark Atomic Reconstruction Technology. Use Ark (as on the Plasmoid Unification Model deck), not Arc. We expand it on first use.",
   },
   {
+    id: "pum",
+    q: "What is the Plasmoid Unification Model?",
+    a: "The Plasmoid Unification Model (PUM) is Malcolm Bendall’s picture of how plasmoids, atoms, and the number locks fit together. This site teaches it as study material, not as settled mainstream science. The Explainers list has a short PUM page.",
+  },
+  {
     id: "meter",
     q: "Should I believe the 90% fuel claims?",
     a: "This site does not lead with them. Lead with the Embry-Riddle Aeronautical University master’s thesis (Master of Systems Engineering, 2026) test: about 9–10% lower fuel use on a small generator, and about 34% less carbon monoxide (CO) in an idle test. The manufacturer, Plasmoid Power, supplied the road-test hardware. Large marketing figures stay labeled inventor claims.",
